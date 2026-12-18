@@ -1,0 +1,33 @@
+{
+  "_source": "Techs -> Stat Overview -> Total Tech Stats, operator recording record_20261217_022421 (17.12.2026). Read by hand from the frames; update when research changes.",
+  "_unit": "percent unless the name says otherwise",
+  "battle": {
+    "Troop ATK": 25, "Troop DEF": 25, "Field Troop ATK": 14, "Field Troop DEF": 12,
+    "Troop ATK in Siege Defenses": 36, "Troop DEF in Siege Defenses": 32,
+    "Troop ATK in Siege Attacks": 41, "Troop DEF in Siege Attacks": 38,
+    "Assaulter ATK": 18, "Assaulter DEF": 18, "Shooter ATK": 18, "Shooter DEF": 18,
+    "Rider ATK": 18, "Rider DEF": 18,
+    "All Heroes' ATK (flat)": 100, "All Heroes' DEF (flat)": 100,
+    "Blood Rose Heroes' ATK (flat)": 200, "Guard of Order Heroes' ATK (flat)": 200,
+    "Wings of Dawn Heroes' ATK (flat)": 200,
+    "Destruction": 20, "City Wall Durability Recovery Rate": 80, "March Speed": 30
+  },
+  "growth": {
+    "Construction Speed": 75, "Research Speed": 40, "Unit Training Speed": 56,
+    "Assaulter Training Speed": 16, "Shooter Training Speed": 23, "Rider Training Speed": 20,
+    "Unit Training Volume (flat)": 20, "Healing Speed": 20, "Hospital Capacity Boost (flat)": 600,
+    "Wood Gathering Speed": 105, "Food Gathering Speed": 105, "Electricity Gathering Speed": 85,
+    "Zent Gathering Speed": 85, "Wood Production Speed": 60, "Food Production Speed": 60,
+    "Wind Turbine Production Speed": 80, "Wind Turbine Yield/h (flat)": 400,
+    "Residence's Zent Production Speed": 20, "Lumberyard's Storage": 40, "Farm Storage": 40,
+    "Wind Turbine's Storage": 52, "Residence's Zent Storage": 9, "Resource Protection Cap": 50,
+    "Troop Load": 20, "Exploration Idle EXP Gains": 10
+  },
+  "alliance_duel": {
+    "All Points": 100, "Resource Gathering Points": 100, "Creep Kill Points": 100,
+    "Modification Blueprint Consumption Points": 100, "Golden Wrench Consumption Points": 100,
+    "Structure Power Points": 100, "Tech Power Points": 100, "Hero Recruiting Points": 60,
+    "Power Core Consumption Points": 100, "Training Points": 100, "Kill Points": 70,
+    "Tier 7-9 Rewards (flat)": 1, "Tier 4-6 Rewards (flat)": 1
+  }
+}

@@ -1,0 +1,12 @@
+windows-capture==2.0.1
+Pillow>=10.0,<13
+# windows-capture 2.0.1 itself requires "opencv-python". Installing
+# opencv-python-headless next to it makes both packages overwrite the same
+# cv2/ folder (found in the Stage 2 venv: 5.0.0 + 4.14.0). Use ONE package.
+opencv-python>=4.8,<6
+numpy>=1.24,<3
+# Optional, separate: python -m pip install winocr
+# Optional, separate: the second reader on the graphics card (farm/gpu_ocr.py), DirectML:
+#   python -m pip install rapidocr_onnxruntime
+#   python -m pip uninstall -y onnxruntime
+#   python -m pip install onnxruntime-directml

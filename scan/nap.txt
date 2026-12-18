@@ -1,0 +1,10 @@
+# Sojusze z NAP (paktem o nieagresji) i własne - NIGDY ich nie atakujemy ani nie zwiadujemy.
+# Klient 15.12. Jeden tag na linię, bez nawiasów.
+SMOB
+ROXY
+GURD
+UA0
+APX4
+HVAU
+# sojusz farm (zasady: farmy nie walczą)
+772F

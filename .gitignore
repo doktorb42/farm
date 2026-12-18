@@ -1,0 +1,56 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# bot: logs, screenshots, recordings and day state (change all the time)
+diagnostics/
+farm_state*.json
+
+# copies of the game database: private chats and other players' data
+scan/test_copy/
+scan/output/
+scan/live_output/
+scan/test_output/
+scan/playground/
+*.db
+*.db-wal
+*.db-shm
+
+# YOLO data (exported game graphics, generated datasets, screenshots)
+yolo/assets/
+yolo/dataset_synthetic/
+yolo/backgrounds/
+yolo/*.items.*
+
+# game files and third-party tools (large, not ours) - new and old places
+badania/dane/
+badania/zewnetrzne/
+resource_test_copy/
+lua_header_trials/
+tools/Il2CppDumper/
+tools/il2cpp_dump/
+tools/unluac_src/
+*.bundle
+*.luac
+*.jar
+*.zip
+
+# editor / extension leftovers
+.github/modernize/.runtime/
+
+# added 18.12: never share (game DB copies from the phone, generated game text, local state)
+scan/phone_live/
+scan/game_texts_en.json
+scan/*.ps1
+*.csv
+*.jsonl
+farm_settings.json
+peva_identity.json
+peva_rules.json
+eye_calibration.json
+*.pt
+runs/
+yolo/dataset_real/
+.github/
+badania/

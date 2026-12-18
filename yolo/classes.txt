@@ -1,0 +1,6 @@
+# nazwa = plik z yolo/assets ; noframe dla przycisków i ikon mapy
+zent        = items/ItemIcons/Common_icon_money.png
+electricity = items/ItemIcons/Common_icon_electricity.png
+food_chest  = items/ItemIcons/Common_icon_foodbox01.png
+btn_search  = ui/Common_New/common_btn_search.png ; noframe
+lod_ruin    = world/LodIcon/ruin_grey_small.png ; noframe

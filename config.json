@@ -1,0 +1,13 @@
+{
+  "sandbox_name": "PEva",
+  "sandboxie_dll_path": "",
+  "preview_width": 950,
+  "preview_height": 570,
+  "preview_interval_ms": 300,
+  "minimum_capture_interval_ms": 250,
+  "discovery_interval_ms": 800,
+  "fixed_client_size": [
+    1280,
+    720
+  ]
+}

@@ -1,0 +1,607 @@
+{
+ "_source": "snapshot 20261216_2359, table 0185 (world monsters), season 2. resistance = monster_buff, threshold = threshold -- meaning to be confirmed in game (the attack window shows 'Virus Resistance: X (Y DMG)'). power = recommend_power.",
+ "Frostbane": {
+  "1": {
+   "power": 320000,
+   "resistance": 10,
+   "threshold": 0
+  },
+  "2": {
+   "power": 416000,
+   "resistance": 30,
+   "threshold": 0
+  },
+  "3": {
+   "power": 627000,
+   "resistance": 50,
+   "threshold": 0
+  },
+  "4": {
+   "power": 769000,
+   "resistance": 75,
+   "threshold": 30
+  },
+  "5": {
+   "power": 918000,
+   "resistance": 100,
+   "threshold": 60
+  },
+  "6": {
+   "power": 1900000,
+   "resistance": 130,
+   "threshold": 90
+  },
+  "7": {
+   "power": 2200000,
+   "resistance": 160,
+   "threshold": 120
+  },
+  "8": {
+   "power": 2500000,
+   "resistance": 220,
+   "threshold": 180
+  },
+  "9": {
+   "power": 2900000,
+   "resistance": 320,
+   "threshold": 250
+  },
+  "10": {
+   "power": 3300000,
+   "resistance": 390,
+   "threshold": 320
+  },
+  "11": {
+   "power": 3700000,
+   "resistance": 460,
+   "threshold": 390
+  },
+  "12": {
+   "power": 3900000,
+   "resistance": 520,
+   "threshold": 460
+  },
+  "13": {
+   "power": 4100000,
+   "resistance": 610,
+   "threshold": 550
+  },
+  "14": {
+   "power": 4300000,
+   "resistance": 700,
+   "threshold": 640
+  },
+  "15": {
+   "power": 4500000,
+   "resistance": 790,
+   "threshold": 730
+  },
+  "16": {
+   "power": 5100000,
+   "resistance": 880,
+   "threshold": 820
+  },
+  "17": {
+   "power": 5400000,
+   "resistance": 970,
+   "threshold": 910
+  },
+  "18": {
+   "power": 5900000,
+   "resistance": 1040,
+   "threshold": 1000
+  },
+  "19": {
+   "power": 6300000,
+   "resistance": 1120,
+   "threshold": 1090
+  },
+  "20": {
+   "power": 6800000,
+   "resistance": 1240,
+   "threshold": 1180
+  },
+  "21": {
+   "power": 7100000,
+   "resistance": 1310,
+   "threshold": 1270
+  },
+  "22": {
+   "power": 7600000,
+   "resistance": 1420,
+   "threshold": 1360
+  },
+  "23": {
+   "power": 7900000,
+   "resistance": 1530,
+   "threshold": 1450
+  },
+  "24": {
+   "power": 8200000,
+   "resistance": 1630,
+   "threshold": 1535
+  },
+  "25": {
+   "power": 8400000,
+   "resistance": 1720,
+   "threshold": 1625
+  },
+  "26": {
+   "power": 8600000,
+   "resistance": 1810,
+   "threshold": 1715
+  },
+  "27": {
+   "power": 8900000,
+   "resistance": 1920,
+   "threshold": 1825
+  },
+  "28": {
+   "power": 9200000,
+   "resistance": 1980,
+   "threshold": 1885
+  },
+  "29": {
+   "power": 9700000,
+   "resistance": 2040,
+   "threshold": 1945
+  },
+  "30": {
+   "power": 10300000,
+   "resistance": 2100,
+   "threshold": 2005
+  },
+  "31": {
+   "power": 10600000,
+   "resistance": 2160,
+   "threshold": 2065
+  },
+  "32": {
+   "power": 11000000,
+   "resistance": 2220,
+   "threshold": 2125
+  },
+  "33": {
+   "power": 11500000,
+   "resistance": 2280,
+   "threshold": 2185
+  },
+  "34": {
+   "power": 11500000,
+   "resistance": 2340,
+   "threshold": 2245
+  },
+  "35": {
+   "power": 11600000,
+   "resistance": 2400,
+   "threshold": 2305
+  },
+  "36": {
+   "power": 11900000,
+   "resistance": 2460,
+   "threshold": 2365
+  },
+  "37": {
+   "power": 12000000,
+   "resistance": 2520,
+   "threshold": 2425
+  },
+  "38": {
+   "power": 12100000,
+   "resistance": 2580,
+   "threshold": 2485
+  },
+  "39": {
+   "power": 12100000,
+   "resistance": 2640,
+   "threshold": 2545
+  },
+  "40": {
+   "power": 12700000,
+   "resistance": 2700,
+   "threshold": 2605
+  },
+  "41": {
+   "power": 12500000,
+   "resistance": 2760,
+   "threshold": 2665
+  },
+  "42": {
+   "power": 13300000,
+   "resistance": 2820,
+   "threshold": 2725
+  },
+  "43": {
+   "power": 14100000,
+   "resistance": 2880,
+   "threshold": 2785
+  },
+  "44": {
+   "power": 14900000,
+   "resistance": 2940,
+   "threshold": 2845
+  },
+  "45": {
+   "power": 15100000,
+   "resistance": 3000,
+   "threshold": 2905
+  },
+  "46": {
+   "power": 15600000,
+   "resistance": 3060,
+   "threshold": 2965
+  },
+  "47": {
+   "power": 15800000,
+   "resistance": 3120,
+   "threshold": 3025
+  },
+  "48": {
+   "power": 16000000,
+   "resistance": 3180,
+   "threshold": 3085
+  },
+  "49": {
+   "power": 16200000,
+   "resistance": 3240,
+   "threshold": 3145
+  },
+  "50": {
+   "power": 16300000,
+   "resistance": 3300,
+   "threshold": 3205
+  },
+  "51": {
+   "power": 17000000,
+   "resistance": 3390,
+   "threshold": 3295
+  },
+  "52": {
+   "power": 17200000,
+   "resistance": 3480,
+   "threshold": 3385
+  },
+  "53": {
+   "power": 17400000,
+   "resistance": 3570,
+   "threshold": 3475
+  },
+  "54": {
+   "power": 17600000,
+   "resistance": 3660,
+   "threshold": 3565
+  },
+  "55": {
+   "power": 17700000,
+   "resistance": 3750,
+   "threshold": 3655
+  },
+  "56": {
+   "power": 18500000,
+   "resistance": 3840,
+   "threshold": 3745
+  },
+  "57": {
+   "power": 19200000,
+   "resistance": 3930,
+   "threshold": 3835
+  },
+  "58": {
+   "power": 19400000,
+   "resistance": 4020,
+   "threshold": 3925
+  },
+  "59": {
+   "power": 19600000,
+   "resistance": 4110,
+   "threshold": 4015
+  },
+  "60": {
+   "power": 19900000,
+   "resistance": 4200,
+   "threshold": 4105
+  }
+ },
+ "Snow Leopard": {
+  "1": {
+   "power": 1100000,
+   "resistance": 10,
+   "threshold": 0
+  },
+  "2": {
+   "power": 1900000,
+   "resistance": 30,
+   "threshold": 0
+  },
+  "3": {
+   "power": 2500000,
+   "resistance": 50,
+   "threshold": 0
+  },
+  "4": {
+   "power": 3500000,
+   "resistance": 75,
+   "threshold": 30
+  },
+  "5": {
+   "power": 4500000,
+   "resistance": 100,
+   "threshold": 60
+  },
+  "6": {
+   "power": 5500000,
+   "resistance": 130,
+   "threshold": 90
+  },
+  "7": {
+   "power": 6700000,
+   "resistance": 160,
+   "threshold": 120
+  },
+  "8": {
+   "power": 8100000,
+   "resistance": 220,
+   "threshold": 180
+  },
+  "9": {
+   "power": 9500000,
+   "resistance": 320,
+   "threshold": 250
+  },
+  "10": {
+   "power": 11000000,
+   "resistance": 390,
+   "threshold": 320
+  },
+  "11": {
+   "power": 11700000,
+   "resistance": 460,
+   "threshold": 390
+  },
+  "12": {
+   "power": 12400000,
+   "resistance": 520,
+   "threshold": 460
+  },
+  "13": {
+   "power": 13200000,
+   "resistance": 610,
+   "threshold": 550
+  },
+  "14": {
+   "power": 13900000,
+   "resistance": 700,
+   "threshold": 640
+  },
+  "15": {
+   "power": 14600000,
+   "resistance": 790,
+   "threshold": 730
+  },
+  "16": {
+   "power": 15300000,
+   "resistance": 880,
+   "threshold": 820
+  },
+  "17": {
+   "power": 16100000,
+   "resistance": 970,
+   "threshold": 910
+  },
+  "18": {
+   "power": 17300000,
+   "resistance": 1040,
+   "threshold": 1000
+  },
+  "19": {
+   "power": 18500000,
+   "resistance": 1120,
+   "threshold": 1090
+  },
+  "20": {
+   "power": 19800000,
+   "resistance": 1240,
+   "threshold": 1180
+  },
+  "21": {
+   "power": 20400000,
+   "resistance": 1310,
+   "threshold": 1270
+  },
+  "22": {
+   "power": 21700000,
+   "resistance": 1420,
+   "threshold": 1360
+  },
+  "23": {
+   "power": 22600000,
+   "resistance": 1530,
+   "threshold": 1450
+  },
+  "24": {
+   "power": 23500000,
+   "resistance": 1630,
+   "threshold": 1535
+  },
+  "25": {
+   "power": 24300000,
+   "resistance": 1720,
+   "threshold": 1625
+  },
+  "26": {
+   "power": 25200000,
+   "resistance": 1810,
+   "threshold": 1715
+  },
+  "27": {
+   "power": 26100000,
+   "resistance": 1920,
+   "threshold": 1825
+  },
+  "28": {
+   "power": 27000000,
+   "resistance": 1980,
+   "threshold": 1885
+  },
+  "29": {
+   "power": 28700000,
+   "resistance": 2040,
+   "threshold": 1945
+  },
+  "30": {
+   "power": 30400000,
+   "resistance": 2100,
+   "threshold": 2005
+  },
+  "31": {
+   "power": 31000000,
+   "resistance": 2160,
+   "threshold": 2065
+  },
+  "32": {
+   "power": 32800000,
+   "resistance": 2220,
+   "threshold": 2125
+  },
+  "33": {
+   "power": 34300000,
+   "resistance": 2280,
+   "threshold": 2185
+  },
+  "34": {
+   "power": 35000000,
+   "resistance": 2340,
+   "threshold": 2245
+  },
+  "35": {
+   "power": 35600000,
+   "resistance": 2400,
+   "threshold": 2305
+  },
+  "36": {
+   "power": 36300000,
+   "resistance": 2460,
+   "threshold": 2365
+  },
+  "37": {
+   "power": 37000000,
+   "resistance": 2520,
+   "threshold": 2425
+  },
+  "38": {
+   "power": 37600000,
+   "resistance": 2580,
+   "threshold": 2485
+  },
+  "39": {
+   "power": 38300000,
+   "resistance": 2640,
+   "threshold": 2545
+  },
+  "40": {
+   "power": 40000000,
+   "resistance": 2700,
+   "threshold": 2605
+  },
+  "41": {
+   "power": 41500000,
+   "resistance": 2760,
+   "threshold": 2665
+  },
+  "42": {
+   "power": 43200000,
+   "resistance": 2820,
+   "threshold": 2725
+  },
+  "43": {
+   "power": 44900000,
+   "resistance": 2880,
+   "threshold": 2785
+  },
+  "44": {
+   "power": 46700000,
+   "resistance": 2940,
+   "threshold": 2845
+  },
+  "45": {
+   "power": 47300000,
+   "resistance": 3000,
+   "threshold": 2905
+  },
+  "46": {
+   "power": 47900000,
+   "resistance": 3060,
+   "threshold": 2965
+  },
+  "47": {
+   "power": 48500000,
+   "resistance": 3120,
+   "threshold": 3025
+  },
+  "48": {
+   "power": 49100000,
+   "resistance": 3180,
+   "threshold": 3085
+  },
+  "49": {
+   "power": 49800000,
+   "resistance": 3240,
+   "threshold": 3145
+  },
+  "50": {
+   "power": 50400000,
+   "resistance": 3300,
+   "threshold": 3205
+  },
+  "51": {
+   "power": 51700000,
+   "resistance": 3390,
+   "threshold": 3295
+  },
+  "52": {
+   "power": 52600000,
+   "resistance": 3480,
+   "threshold": 3385
+  },
+  "53": {
+   "power": 53600000,
+   "resistance": 3570,
+   "threshold": 3475
+  },
+  "54": {
+   "power": 54500000,
+   "resistance": 3660,
+   "threshold": 3565
+  },
+  "55": {
+   "power": 55500000,
+   "resistance": 3750,
+   "threshold": 3655
+  },
+  "56": {
+   "power": 56500000,
+   "resistance": 3840,
+   "threshold": 3745
+  },
+  "57": {
+   "power": 57400000,
+   "resistance": 3930,
+   "threshold": 3835
+  },
+  "58": {
+   "power": 58400000,
+   "resistance": 4020,
+   "threshold": 3925
+  },
+  "59": {
+   "power": 59400000,
+   "resistance": 4110,
+   "threshold": 4015
+  },
+  "60": {
+   "power": 60400000,
+   "resistance": 4200,
+   "threshold": 4105
+  }
+ }
+}

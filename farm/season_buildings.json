@@ -1,0 +1,4878 @@
+{
+ "source": "game 20261216_2359 textasset_0062 (season 2 buildings); cost_to_next = cost of Lv.N -> Lv.N+1 (matches the game window 17.12)",
+ "buildings": {
+  "Bio Lab": {
+   "max_level": 30,
+   "levels": {
+    "0": {
+     "cost_to_next": {
+      "frost_core": 0,
+      "icebloom": 450
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 700,
+      "icebloom": 1350
+     },
+     "time_s": 21753,
+     "power": 100,
+     "icebloom_per_h": 0,
+     "resistance": 60,
+     "local_num": "60"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 1690,
+      "icebloom": 33000
+     },
+     "time_s": 26104,
+     "power": 635,
+     "icebloom_per_h": 0,
+     "resistance": 120,
+     "local_num": "120"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 3380,
+      "icebloom": 56090
+     },
+     "time_s": 31325,
+     "power": 1293,
+     "icebloom_per_h": 0,
+     "resistance": 180,
+     "local_num": "180"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 6090,
+      "icebloom": 89750
+     },
+     "time_s": 37590,
+     "power": 2108,
+     "icebloom_per_h": 0,
+     "resistance": 240,
+     "local_num": "240"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 35300,
+      "icebloom": 379970
+     },
+     "time_s": 66043,
+     "power": 8779,
+     "icebloom_per_h": 0,
+     "resistance": 660,
+     "local_num": "660"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 44200,
+      "icebloom": 455960
+     },
+     "time_s": 99065,
+     "power": 11422,
+     "icebloom_per_h": 0,
+     "resistance": 750,
+     "local_num": "750"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 55200,
+      "icebloom": 547150
+     },
+     "time_s": 148598,
+     "power": 15222,
+     "icebloom_per_h": 0,
+     "resistance": 840,
+     "local_num": "840"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 69000,
+      "icebloom": 656580
+     },
+     "time_s": 163458,
+     "power": 19526,
+     "icebloom_per_h": 0,
+     "resistance": 930,
+     "local_num": "930"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 86300,
+      "icebloom": 787900
+     },
+     "time_s": 179803,
+     "power": 24415,
+     "icebloom_per_h": 0,
+     "resistance": 1050,
+     "local_num": "1050"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 121000,
+      "icebloom": 1024260
+     },
+     "time_s": 197784,
+     "power": 29988,
+     "icebloom_per_h": 0,
+     "resistance": 1170,
+     "local_num": "1170"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 151000,
+      "icebloom": 1229120
+     },
+     "time_s": 217562,
+     "power": 36607,
+     "icebloom_per_h": 0,
+     "resistance": 1290,
+     "local_num": "1290"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 181000,
+      "icebloom": 1474940
+     },
+     "time_s": 239319,
+     "power": 44224,
+     "icebloom_per_h": 0,
+     "resistance": 1410,
+     "local_num": "1410"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 217000,
+      "icebloom": 1769930
+     },
+     "time_s": 263250,
+     "power": 52882,
+     "icebloom_per_h": 0,
+     "resistance": 1500,
+     "local_num": "1500"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 283000,
+      "icebloom": 2123910
+     },
+     "time_s": 289576,
+     "power": 62742,
+     "icebloom_per_h": 0,
+     "resistance": 1620,
+     "local_num": "1620"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 339000,
+      "icebloom": 2548700
+     },
+     "time_s": 434364,
+     "power": 76735,
+     "icebloom_per_h": 0,
+     "resistance": 1740,
+     "local_num": "1740"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 475000,
+      "icebloom": 3185870
+     },
+     "time_s": 651546,
+     "power": 96122,
+     "icebloom_per_h": 0,
+     "resistance": 1890,
+     "local_num": "1890"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 560000,
+      "icebloom": 3504460
+     },
+     "time_s": 912164,
+     "power": 123271,
+     "icebloom_per_h": 0,
+     "resistance": 2040,
+     "local_num": "2040"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 661000,
+      "icebloom": 3854900
+     },
+     "time_s": 1094597,
+     "power": 155662,
+     "icebloom_per_h": 0,
+     "resistance": 2190,
+     "local_num": "2190"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 780000,
+      "icebloom": 4240390
+     },
+     "time_s": 1313516,
+     "power": 194326,
+     "icebloom_per_h": 0,
+     "resistance": 2340,
+     "local_num": "2340"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 897000,
+      "icebloom": 4664430
+     },
+     "time_s": 1576220,
+     "power": 240475,
+     "icebloom_per_h": 0,
+     "resistance": 2520,
+     "local_num": "2520"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 1030000,
+      "icebloom": 5130880
+     },
+     "time_s": 1891464,
+     "power": 295123,
+     "icebloom_per_h": 0,
+     "resistance": 2700,
+     "local_num": "2700"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 1190000,
+      "icebloom": 5643970
+     },
+     "time_s": 2269757,
+     "power": 359830,
+     "icebloom_per_h": 0,
+     "resistance": 2880,
+     "local_num": "2880"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 1360000,
+      "icebloom": 6208360
+     },
+     "time_s": 2723708,
+     "power": 436616,
+     "icebloom_per_h": 0,
+     "resistance": 3060,
+     "local_num": "3060"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 1570000,
+      "icebloom": 6829200
+     },
+     "time_s": 2996079,
+     "power": 522037,
+     "icebloom_per_h": 0,
+     "resistance": 3240,
+     "local_num": "3240"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 1800000,
+      "icebloom": 7512120
+     },
+     "time_s": 3295687,
+     "power": 617388,
+     "icebloom_per_h": 0,
+     "resistance": 3420,
+     "local_num": "3420"
+    },
+    "30": {
+     "cost_to_next": {},
+     "time_s": 3625256,
+     "power": 723643,
+     "icebloom_per_h": 0,
+     "resistance": 3600,
+     "local_num": "3600"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 25200,
+      "icebloom": 271400
+     },
+     "time_s": 55036,
+     "power": 6986,
+     "icebloom_per_h": 0,
+     "resistance": 570,
+     "local_num": "570"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 21000,
+      "icebloom": 226170
+     },
+     "time_s": 50033,
+     "power": 5492,
+     "icebloom_per_h": 0,
+     "resistance": 480,
+     "local_num": "480"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 17500,
+      "icebloom": 188470
+     },
+     "time_s": 45484,
+     "power": 4164,
+     "icebloom_per_h": 0,
+     "resistance": 390,
+     "local_num": "390"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 11000,
+      "icebloom": 134620
+     },
+     "time_s": 41349,
+     "power": 3049,
+     "icebloom_per_h": 0,
+     "resistance": 300,
+     "local_num": "300"
+    }
+   }
+  },
+  "Icy Arsenal": {
+   "max_level": 30,
+   "levels": {
+    "1": {
+     "cost_to_next": {
+      "frost_core": 8620,
+      "icebloom": 490
+     },
+     "time_s": 17578,
+     "power": 300,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "3"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 14700,
+      "icebloom": 1170
+     },
+     "time_s": 21093,
+     "power": 883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "6"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 24900,
+      "icebloom": 2220
+     },
+     "time_s": 25312,
+     "power": 1664,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "9"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 37400,
+      "icebloom": 3780
+     },
+     "time_s": 30374,
+     "power": 2738,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "12"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 52300,
+      "icebloom": 6430
+     },
+     "time_s": 36449,
+     "power": 4168,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "15"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 57600,
+      "icebloom": 9640
+     },
+     "time_s": 43739,
+     "power": 6023,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "18"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 63300,
+      "icebloom": 10610
+     },
+     "time_s": 52487,
+     "power": 8152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "21"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 69700,
+      "icebloom": 11670
+     },
+     "time_s": 62985,
+     "power": 10598,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "24"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 90600,
+      "icebloom": 15170
+     },
+     "time_s": 75582,
+     "power": 13416,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "27"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 146000,
+      "icebloom": 34490
+     },
+     "time_s": 147868,
+     "power": 36781,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "42"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 160000,
+      "icebloom": 39660
+     },
+     "time_s": 155262,
+     "power": 42623,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "45"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 176000,
+      "icebloom": 43630
+     },
+     "time_s": 163025,
+     "power": 48883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "48"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 194000,
+      "icebloom": 47990
+     },
+     "time_s": 171176,
+     "power": 55606,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "51"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 233000,
+      "icebloom": 57590
+     },
+     "time_s": 179735,
+     "power": 62838,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "54"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 268000,
+      "icebloom": 63340
+     },
+     "time_s": 233655,
+     "power": 71879,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "57"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 308000,
+      "icebloom": 82350
+     },
+     "time_s": 303752,
+     "power": 82979,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "60"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 354000,
+      "icebloom": 90580
+     },
+     "time_s": 364503,
+     "power": 96044,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "63"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 407000,
+      "icebloom": 99640
+     },
+     "time_s": 400953,
+     "power": 110700,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "66"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 469000,
+      "icebloom": 109600
+     },
+     "time_s": 441048,
+     "power": 127152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "69"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 515000,
+      "icebloom": 117280
+     },
+     "time_s": 485153,
+     "power": 145648,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "72"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 567000,
+      "icebloom": 125490
+     },
+     "time_s": 533669,
+     "power": 165977,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "75"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 624000,
+      "icebloom": 134270
+     },
+     "time_s": 587036,
+     "power": 188348,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "78"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 686000,
+      "icebloom": 143670
+     },
+     "time_s": 645739,
+     "power": 212962,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "81"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 755000,
+      "icebloom": 153730
+     },
+     "time_s": 671569,
+     "power": 239255,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "84"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 830000,
+      "icebloom": 164490
+     },
+     "time_s": 698432,
+     "power": 267379,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "87"
+    },
+    "30": {
+     "cost_to_next": {
+      "frost_core": 913000,
+      "icebloom": 197380
+     },
+     "time_s": 726369,
+     "power": 297468,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "90"
+    },
+    "31": {
+     "cost_to_next": {
+      "frost_core": 986000,
+      "icebloom": 203310
+     },
+     "time_s": 871643,
+     "power": 332019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "93"
+    },
+    "32": {
+     "cost_to_next": {
+      "frost_core": 1070000,
+      "icebloom": 209400
+     },
+     "time_s": 897792,
+     "power": 368462,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "96"
+    },
+    "33": {
+     "cost_to_next": {
+      "frost_core": 1150000,
+      "icebloom": 215690
+     },
+     "time_s": 924726,
+     "power": 407019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "99"
+    },
+    "34": {
+     "cost_to_next": {
+      "frost_core": 1240000,
+      "icebloom": 222160
+     },
+     "time_s": 952468,
+     "power": 447630,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "102"
+    },
+    "35": {
+     "cost_to_next": {
+      "frost_core": 1340000,
+      "icebloom": 228820
+     },
+     "time_s": 981042,
+     "power": 490500,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "105"
+    },
+    "36": {
+     "cost_to_next": {
+      "frost_core": 1450000,
+      "icebloom": 235690
+     },
+     "time_s": 1010473,
+     "power": 535834,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "108"
+    },
+    "37": {
+     "cost_to_next": {
+      "frost_core": 1560000,
+      "icebloom": 242760
+     },
+     "time_s": 1040787,
+     "power": 583837,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "111"
+    },
+    "38": {
+     "cost_to_next": {
+      "frost_core": 1690000,
+      "icebloom": 250040
+     },
+     "time_s": 1072011,
+     "power": 634527,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "114"
+    },
+    "39": {
+     "cost_to_next": {
+      "frost_core": 1830000,
+      "icebloom": 257540
+     },
+     "time_s": 1104171,
+     "power": 688297,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "117"
+    },
+    "40": {
+     "cost_to_next": {
+      "frost_core": 1970000,
+      "icebloom": 265270
+     },
+     "time_s": 1137296,
+     "power": 745355,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "120"
+    },
+    "41": {
+     "cost_to_next": {
+      "frost_core": 2070000,
+      "icebloom": 273230
+     },
+     "time_s": 1171415,
+     "power": 805720,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "123"
+    },
+    "42": {
+     "cost_to_next": {
+      "frost_core": 2170000,
+      "icebloom": 281420
+     },
+     "time_s": 1206558,
+     "power": 868663,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "126"
+    },
+    "43": {
+     "cost_to_next": {
+      "frost_core": 2280000,
+      "icebloom": 289860
+     },
+     "time_s": 1242754,
+     "power": 934205,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "129"
+    },
+    "44": {
+     "cost_to_next": {
+      "frost_core": 2400000,
+      "icebloom": 298560
+     },
+     "time_s": 1280037,
+     "power": 1002555,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "132"
+    },
+    "45": {
+     "cost_to_next": {
+      "frost_core": 2520000,
+      "icebloom": 307520
+     },
+     "time_s": 1318438,
+     "power": 1073923,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "135"
+    },
+    "46": {
+     "cost_to_next": {
+      "frost_core": 2640000,
+      "icebloom": 316740
+     },
+     "time_s": 1357991,
+     "power": 1148332,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "138"
+    },
+    "47": {
+     "cost_to_next": {
+      "frost_core": 2770000,
+      "icebloom": 326250
+     },
+     "time_s": 1398731,
+     "power": 1225806,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "141"
+    },
+    "48": {
+     "cost_to_next": {
+      "frost_core": 2910000,
+      "icebloom": 336030
+     },
+     "time_s": 1440693,
+     "power": 1306557,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "144"
+    },
+    "49": {
+     "cost_to_next": {
+      "frost_core": 3060000,
+      "icebloom": 346110
+     },
+     "time_s": 1483914,
+     "power": 1390797,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "147"
+    },
+    "50": {
+     "cost_to_next": {},
+     "time_s": 1528431,
+     "power": 1478740,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "150"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 133000,
+      "icebloom": 26530
+     },
+     "time_s": 140827,
+     "power": 31330,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "39"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 121000,
+      "icebloom": 23070
+     },
+     "time_s": 134121,
+     "power": 26245,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "36"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 110000,
+      "icebloom": 20060
+     },
+     "time_s": 127734,
+     "power": 21501,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "33"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 99600,
+      "icebloom": 17440
+     },
+     "time_s": 98257,
+     "power": 17079,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "30"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 4540,
+      "icebloom": 170
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    }
+   }
+  },
+  "Icy Fort": {
+   "max_level": 30,
+   "levels": {
+    "31": {
+     "cost_to_next": {
+      "frost_core": 986000,
+      "icebloom": 203310
+     },
+     "time_s": 871643,
+     "power": 332019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "93"
+    },
+    "32": {
+     "cost_to_next": {
+      "frost_core": 1070000,
+      "icebloom": 209400
+     },
+     "time_s": 897792,
+     "power": 368462,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "96"
+    },
+    "33": {
+     "cost_to_next": {
+      "frost_core": 1150000,
+      "icebloom": 215690
+     },
+     "time_s": 924726,
+     "power": 407019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "99"
+    },
+    "34": {
+     "cost_to_next": {
+      "frost_core": 1240000,
+      "icebloom": 222160
+     },
+     "time_s": 952468,
+     "power": 447630,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "102"
+    },
+    "35": {
+     "cost_to_next": {
+      "frost_core": 1340000,
+      "icebloom": 228820
+     },
+     "time_s": 981042,
+     "power": 490500,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "105"
+    },
+    "36": {
+     "cost_to_next": {
+      "frost_core": 1450000,
+      "icebloom": 235690
+     },
+     "time_s": 1010473,
+     "power": 535834,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "108"
+    },
+    "37": {
+     "cost_to_next": {
+      "frost_core": 1560000,
+      "icebloom": 242760
+     },
+     "time_s": 1040787,
+     "power": 583837,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "111"
+    },
+    "38": {
+     "cost_to_next": {
+      "frost_core": 1690000,
+      "icebloom": 250040
+     },
+     "time_s": 1072011,
+     "power": 634527,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "114"
+    },
+    "39": {
+     "cost_to_next": {
+      "frost_core": 1830000,
+      "icebloom": 257540
+     },
+     "time_s": 1104171,
+     "power": 688297,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "117"
+    },
+    "40": {
+     "cost_to_next": {
+      "frost_core": 1970000,
+      "icebloom": 265270
+     },
+     "time_s": 1137296,
+     "power": 745355,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "120"
+    },
+    "41": {
+     "cost_to_next": {
+      "frost_core": 2070000,
+      "icebloom": 273230
+     },
+     "time_s": 1171415,
+     "power": 805720,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "123"
+    },
+    "42": {
+     "cost_to_next": {
+      "frost_core": 2170000,
+      "icebloom": 281420
+     },
+     "time_s": 1206558,
+     "power": 868663,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "126"
+    },
+    "43": {
+     "cost_to_next": {
+      "frost_core": 2280000,
+      "icebloom": 289860
+     },
+     "time_s": 1242754,
+     "power": 934205,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "129"
+    },
+    "44": {
+     "cost_to_next": {
+      "frost_core": 2400000,
+      "icebloom": 298560
+     },
+     "time_s": 1280037,
+     "power": 1002555,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "132"
+    },
+    "50": {
+     "cost_to_next": {},
+     "time_s": 1528431,
+     "power": 1478740,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "150"
+    },
+    "49": {
+     "cost_to_next": {
+      "frost_core": 3060000,
+      "icebloom": 346110
+     },
+     "time_s": 1483914,
+     "power": 1390797,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "147"
+    },
+    "48": {
+     "cost_to_next": {
+      "frost_core": 2910000,
+      "icebloom": 336030
+     },
+     "time_s": 1440693,
+     "power": 1306557,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "144"
+    },
+    "47": {
+     "cost_to_next": {
+      "frost_core": 2770000,
+      "icebloom": 326250
+     },
+     "time_s": 1398731,
+     "power": 1225806,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "141"
+    },
+    "46": {
+     "cost_to_next": {
+      "frost_core": 2640000,
+      "icebloom": 316740
+     },
+     "time_s": 1357991,
+     "power": 1148332,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "138"
+    },
+    "45": {
+     "cost_to_next": {
+      "frost_core": 2520000,
+      "icebloom": 307520
+     },
+     "time_s": 1318438,
+     "power": 1073923,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "135"
+    },
+    "30": {
+     "cost_to_next": {
+      "frost_core": 913000,
+      "icebloom": 197380
+     },
+     "time_s": 726369,
+     "power": 297468,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "90"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 830000,
+      "icebloom": 164490
+     },
+     "time_s": 698432,
+     "power": 267379,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "87"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 755000,
+      "icebloom": 153730
+     },
+     "time_s": 671569,
+     "power": 239255,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "84"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 686000,
+      "icebloom": 143670
+     },
+     "time_s": 645739,
+     "power": 212962,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "81"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 624000,
+      "icebloom": 134270
+     },
+     "time_s": 587036,
+     "power": 188348,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "78"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 567000,
+      "icebloom": 125490
+     },
+     "time_s": 533669,
+     "power": 165977,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "75"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 515000,
+      "icebloom": 117280
+     },
+     "time_s": 485153,
+     "power": 145648,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "72"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 469000,
+      "icebloom": 109600
+     },
+     "time_s": 441048,
+     "power": 127152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "69"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 407000,
+      "icebloom": 99640
+     },
+     "time_s": 400953,
+     "power": 110700,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "66"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 354000,
+      "icebloom": 90580
+     },
+     "time_s": 364503,
+     "power": 96044,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "63"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 308000,
+      "icebloom": 82350
+     },
+     "time_s": 303752,
+     "power": 82979,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "60"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 268000,
+      "icebloom": 63340
+     },
+     "time_s": 233655,
+     "power": 71879,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "57"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 233000,
+      "icebloom": 57590
+     },
+     "time_s": 179735,
+     "power": 62838,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "54"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 194000,
+      "icebloom": 47990
+     },
+     "time_s": 171176,
+     "power": 55606,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "51"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 176000,
+      "icebloom": 43630
+     },
+     "time_s": 163025,
+     "power": 48883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "48"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 160000,
+      "icebloom": 39660
+     },
+     "time_s": 155262,
+     "power": 42623,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "45"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 146000,
+      "icebloom": 34490
+     },
+     "time_s": 147868,
+     "power": 36781,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "42"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 133000,
+      "icebloom": 26530
+     },
+     "time_s": 140827,
+     "power": 31330,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "39"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 121000,
+      "icebloom": 23070
+     },
+     "time_s": 134121,
+     "power": 26245,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "36"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 110000,
+      "icebloom": 20060
+     },
+     "time_s": 127734,
+     "power": 21501,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "33"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 99600,
+      "icebloom": 17440
+     },
+     "time_s": 98257,
+     "power": 17079,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "30"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 90600,
+      "icebloom": 15170
+     },
+     "time_s": 75582,
+     "power": 13416,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "27"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 69700,
+      "icebloom": 11670
+     },
+     "time_s": 62985,
+     "power": 10598,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "24"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 63300,
+      "icebloom": 10610
+     },
+     "time_s": 52487,
+     "power": 8152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "21"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 57600,
+      "icebloom": 9640
+     },
+     "time_s": 43739,
+     "power": 6023,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "18"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 52300,
+      "icebloom": 6430
+     },
+     "time_s": 36449,
+     "power": 4168,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "15"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 37400,
+      "icebloom": 3780
+     },
+     "time_s": 30374,
+     "power": 2738,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "12"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 24900,
+      "icebloom": 2220
+     },
+     "time_s": 25312,
+     "power": 1664,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "9"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 14700,
+      "icebloom": 1170
+     },
+     "time_s": 21093,
+     "power": 883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "6"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 8620,
+      "icebloom": 490
+     },
+     "time_s": 17578,
+     "power": 300,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "3"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 4540,
+      "icebloom": 170
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    }
+   }
+  },
+  "Smart Greenhouse Ⅳ": {
+   "max_level": 30,
+   "levels": {
+    "26": {
+     "cost_to_next": {
+      "frost_core": 1780000,
+      "icebloom": 0
+     },
+     "time_s": 437460,
+     "power": 218356,
+     "icebloom_per_h": 10110,
+     "resistance": 0,
+     "local_num": "10110"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 2050000,
+      "icebloom": 0
+     },
+     "time_s": 524952,
+     "power": 262230,
+     "icebloom_per_h": 10490,
+     "resistance": 0,
+     "local_num": "10490"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 2350000,
+      "icebloom": 0
+     },
+     "time_s": 577447,
+     "power": 312216,
+     "icebloom_per_h": 10890,
+     "resistance": 0,
+     "local_num": "10890"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 2710000,
+      "icebloom": 0
+     },
+     "time_s": 635192,
+     "power": 368982,
+     "icebloom_per_h": 11280,
+     "resistance": 0,
+     "local_num": "11280"
+    },
+    "30": {
+     "cost_to_next": {},
+     "time_s": 698711,
+     "power": 433768,
+     "icebloom_per_h": 11660,
+     "resistance": 0,
+     "local_num": "11660"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 1550000,
+      "icebloom": 0
+     },
+     "time_s": 364550,
+     "power": 180545,
+     "icebloom_per_h": 9720,
+     "resistance": 0,
+     "local_num": "9720"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 1350000,
+      "icebloom": 0
+     },
+     "time_s": 303791,
+     "power": 147942,
+     "icebloom_per_h": 9330,
+     "resistance": 0,
+     "local_num": "9330"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 1170000,
+      "icebloom": 0
+     },
+     "time_s": 253159,
+     "power": 119929,
+     "icebloom_per_h": 8950,
+     "resistance": 0,
+     "local_num": "8950"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 992000,
+      "icebloom": 0
+     },
+     "time_s": 210966,
+     "power": 96266,
+     "icebloom_per_h": 8550,
+     "resistance": 0,
+     "local_num": "8550"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 841000,
+      "icebloom": 0
+     },
+     "time_s": 175805,
+     "power": 76278,
+     "icebloom_per_h": 8160,
+     "resistance": 0,
+     "local_num": "8160"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 712000,
+      "icebloom": 0
+     },
+     "time_s": 125575,
+     "power": 59412,
+     "icebloom_per_h": 7780,
+     "resistance": 0,
+     "local_num": "7780"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 509000,
+      "icebloom": 0
+     },
+     "time_s": 83716,
+     "power": 47357,
+     "icebloom_per_h": 7390,
+     "resistance": 0,
+     "local_num": "7390"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 424000,
+      "icebloom": 0
+     },
+     "time_s": 55811,
+     "power": 37733,
+     "icebloom_per_h": 7000,
+     "resistance": 0,
+     "local_num": "7000"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 326000,
+      "icebloom": 0
+     },
+     "time_s": 50737,
+     "power": 30505,
+     "icebloom_per_h": 6610,
+     "resistance": 0,
+     "local_num": "6610"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 272000,
+      "icebloom": 0
+     },
+     "time_s": 46125,
+     "power": 24391,
+     "icebloom_per_h": 6220,
+     "resistance": 0,
+     "local_num": "6220"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 226000,
+      "icebloom": 0
+     },
+     "time_s": 41931,
+     "power": 19231,
+     "icebloom_per_h": 5830,
+     "resistance": 0,
+     "local_num": "5830"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 181000,
+      "icebloom": 0
+     },
+     "time_s": 38119,
+     "power": 14999,
+     "icebloom_per_h": 5450,
+     "resistance": 0,
+     "local_num": "5450"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 129000,
+      "icebloom": 0
+     },
+     "time_s": 34654,
+     "power": 11818,
+     "icebloom_per_h": 5060,
+     "resistance": 0,
+     "local_num": "5060"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 104000,
+      "icebloom": 0
+     },
+     "time_s": 31504,
+     "power": 9175,
+     "icebloom_per_h": 4660,
+     "resistance": 0,
+     "local_num": "4660"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 82800,
+      "icebloom": 0
+     },
+     "time_s": 28640,
+     "power": 6993,
+     "icebloom_per_h": 4280,
+     "resistance": 0,
+     "local_num": "4280"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 66300,
+      "icebloom": 0
+     },
+     "time_s": 19093,
+     "power": 5178,
+     "icebloom_per_h": 3890,
+     "resistance": 0,
+     "local_num": "3890"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 53000,
+      "icebloom": 0
+     },
+     "time_s": 12728,
+     "power": 3803,
+     "icebloom_per_h": 3500,
+     "resistance": 0,
+     "local_num": "3500"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 37900,
+      "icebloom": 0
+     },
+     "time_s": 10607,
+     "power": 2838,
+     "icebloom_per_h": 3110,
+     "resistance": 0,
+     "local_num": "3110"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 31600,
+      "icebloom": 0
+     },
+     "time_s": 8839,
+     "power": 2034,
+     "icebloom_per_h": 2720,
+     "resistance": 0,
+     "local_num": "2720"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 26300,
+      "icebloom": 0
+     },
+     "time_s": 7366,
+     "power": 1365,
+     "icebloom_per_h": 2330,
+     "resistance": 0,
+     "local_num": "2330"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 16400,
+      "icebloom": 0
+     },
+     "time_s": 6138,
+     "power": 911,
+     "icebloom_per_h": 1940,
+     "resistance": 0,
+     "local_num": "1940"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 9130,
+      "icebloom": 0
+     },
+     "time_s": 5115,
+     "power": 618,
+     "icebloom_per_h": 1560,
+     "resistance": 0,
+     "local_num": "1560"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 5070,
+      "icebloom": 0
+     },
+     "time_s": 4262,
+     "power": 421,
+     "icebloom_per_h": 1170,
+     "resistance": 0,
+     "local_num": "1170"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 2540,
+      "icebloom": 0
+     },
+     "time_s": 3552,
+     "power": 289,
+     "icebloom_per_h": 760,
+     "resistance": 0,
+     "local_num": "760"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 1010,
+      "icebloom": 0
+     },
+     "time_s": 2960,
+     "power": 200,
+     "icebloom_per_h": 410,
+     "resistance": 0,
+     "local_num": "410"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 300,
+      "icebloom": 0
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    }
+   }
+  },
+  "Icy Arsenal Ⅱ": {
+   "max_level": 30,
+   "levels": {
+    "36": {
+     "cost_to_next": {
+      "frost_core": 1450000,
+      "icebloom": 235690
+     },
+     "time_s": 1010473,
+     "power": 535834,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "108"
+    },
+    "37": {
+     "cost_to_next": {
+      "frost_core": 1560000,
+      "icebloom": 242760
+     },
+     "time_s": 1040787,
+     "power": 583837,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "111"
+    },
+    "38": {
+     "cost_to_next": {
+      "frost_core": 1690000,
+      "icebloom": 250040
+     },
+     "time_s": 1072011,
+     "power": 634527,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "114"
+    },
+    "39": {
+     "cost_to_next": {
+      "frost_core": 1830000,
+      "icebloom": 257540
+     },
+     "time_s": 1104171,
+     "power": 688297,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "117"
+    },
+    "40": {
+     "cost_to_next": {
+      "frost_core": 1970000,
+      "icebloom": 265270
+     },
+     "time_s": 1137296,
+     "power": 745355,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "120"
+    },
+    "41": {
+     "cost_to_next": {
+      "frost_core": 2070000,
+      "icebloom": 273230
+     },
+     "time_s": 1171415,
+     "power": 805720,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "123"
+    },
+    "42": {
+     "cost_to_next": {
+      "frost_core": 2170000,
+      "icebloom": 281420
+     },
+     "time_s": 1206558,
+     "power": 868663,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "126"
+    },
+    "43": {
+     "cost_to_next": {
+      "frost_core": 2280000,
+      "icebloom": 289860
+     },
+     "time_s": 1242754,
+     "power": 934205,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "129"
+    },
+    "44": {
+     "cost_to_next": {
+      "frost_core": 2400000,
+      "icebloom": 298560
+     },
+     "time_s": 1280037,
+     "power": 1002555,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "132"
+    },
+    "45": {
+     "cost_to_next": {
+      "frost_core": 2520000,
+      "icebloom": 307520
+     },
+     "time_s": 1318438,
+     "power": 1073923,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "135"
+    },
+    "46": {
+     "cost_to_next": {
+      "frost_core": 2640000,
+      "icebloom": 316740
+     },
+     "time_s": 1357991,
+     "power": 1148332,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "138"
+    },
+    "47": {
+     "cost_to_next": {
+      "frost_core": 2770000,
+      "icebloom": 326250
+     },
+     "time_s": 1398731,
+     "power": 1225806,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "141"
+    },
+    "48": {
+     "cost_to_next": {
+      "frost_core": 2910000,
+      "icebloom": 336030
+     },
+     "time_s": 1440693,
+     "power": 1306557,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "144"
+    },
+    "49": {
+     "cost_to_next": {
+      "frost_core": 3060000,
+      "icebloom": 346110
+     },
+     "time_s": 1483914,
+     "power": 1390797,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "147"
+    },
+    "50": {
+     "cost_to_next": {},
+     "time_s": 1528431,
+     "power": 1478740,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "150"
+    },
+    "35": {
+     "cost_to_next": {
+      "frost_core": 1340000,
+      "icebloom": 228820
+     },
+     "time_s": 981042,
+     "power": 490500,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "105"
+    },
+    "34": {
+     "cost_to_next": {
+      "frost_core": 1240000,
+      "icebloom": 222160
+     },
+     "time_s": 952468,
+     "power": 447630,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "102"
+    },
+    "33": {
+     "cost_to_next": {
+      "frost_core": 1150000,
+      "icebloom": 215690
+     },
+     "time_s": 924726,
+     "power": 407019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "99"
+    },
+    "32": {
+     "cost_to_next": {
+      "frost_core": 1070000,
+      "icebloom": 209400
+     },
+     "time_s": 897792,
+     "power": 368462,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "96"
+    },
+    "31": {
+     "cost_to_next": {
+      "frost_core": 986000,
+      "icebloom": 203310
+     },
+     "time_s": 871643,
+     "power": 332019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "93"
+    },
+    "30": {
+     "cost_to_next": {
+      "frost_core": 913000,
+      "icebloom": 197380
+     },
+     "time_s": 726369,
+     "power": 297468,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "90"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 830000,
+      "icebloom": 164490
+     },
+     "time_s": 698432,
+     "power": 267379,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "87"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 755000,
+      "icebloom": 153730
+     },
+     "time_s": 671569,
+     "power": 239255,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "84"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 686000,
+      "icebloom": 143670
+     },
+     "time_s": 645739,
+     "power": 212962,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "81"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 624000,
+      "icebloom": 134270
+     },
+     "time_s": 587036,
+     "power": 188348,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "78"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 567000,
+      "icebloom": 125490
+     },
+     "time_s": 533669,
+     "power": 165977,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "75"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 515000,
+      "icebloom": 117280
+     },
+     "time_s": 485153,
+     "power": 145648,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "72"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 469000,
+      "icebloom": 109600
+     },
+     "time_s": 441048,
+     "power": 127152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "69"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 407000,
+      "icebloom": 99640
+     },
+     "time_s": 400953,
+     "power": 110700,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "66"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 354000,
+      "icebloom": 90580
+     },
+     "time_s": 364503,
+     "power": 96044,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "63"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 308000,
+      "icebloom": 82350
+     },
+     "time_s": 303752,
+     "power": 82979,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "60"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 268000,
+      "icebloom": 63340
+     },
+     "time_s": 233655,
+     "power": 71879,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "57"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 233000,
+      "icebloom": 57590
+     },
+     "time_s": 179735,
+     "power": 62838,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "54"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 194000,
+      "icebloom": 47990
+     },
+     "time_s": 171176,
+     "power": 55606,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "51"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 176000,
+      "icebloom": 43630
+     },
+     "time_s": 163025,
+     "power": 48883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "48"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 160000,
+      "icebloom": 39660
+     },
+     "time_s": 155262,
+     "power": 42623,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "45"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 146000,
+      "icebloom": 34490
+     },
+     "time_s": 147868,
+     "power": 36781,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "42"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 133000,
+      "icebloom": 26530
+     },
+     "time_s": 140827,
+     "power": 31330,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "39"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 121000,
+      "icebloom": 23070
+     },
+     "time_s": 134121,
+     "power": 26245,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "36"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 110000,
+      "icebloom": 20060
+     },
+     "time_s": 127734,
+     "power": 21501,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "33"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 99600,
+      "icebloom": 17440
+     },
+     "time_s": 98257,
+     "power": 17079,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "30"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 90600,
+      "icebloom": 15170
+     },
+     "time_s": 75582,
+     "power": 13416,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "27"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 69700,
+      "icebloom": 11670
+     },
+     "time_s": 62985,
+     "power": 10598,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "24"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 63300,
+      "icebloom": 10610
+     },
+     "time_s": 52487,
+     "power": 8152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "21"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 57600,
+      "icebloom": 9640
+     },
+     "time_s": 43739,
+     "power": 6023,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "18"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 52300,
+      "icebloom": 6430
+     },
+     "time_s": 36449,
+     "power": 4168,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "15"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 37400,
+      "icebloom": 3780
+     },
+     "time_s": 30374,
+     "power": 2738,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "12"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 24900,
+      "icebloom": 2220
+     },
+     "time_s": 25312,
+     "power": 1664,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "9"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 14700,
+      "icebloom": 1170
+     },
+     "time_s": 21093,
+     "power": 883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "6"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 8620,
+      "icebloom": 490
+     },
+     "time_s": 17578,
+     "power": 300,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "3"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 4540,
+      "icebloom": 170
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    }
+   }
+  },
+  "Icy Fort Ⅱ": {
+   "max_level": 30,
+   "levels": {
+    "50": {
+     "cost_to_next": {},
+     "time_s": 1528431,
+     "power": 1478740,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "150"
+    },
+    "49": {
+     "cost_to_next": {
+      "frost_core": 3060000,
+      "icebloom": 346110
+     },
+     "time_s": 1483914,
+     "power": 1390797,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "147"
+    },
+    "48": {
+     "cost_to_next": {
+      "frost_core": 2910000,
+      "icebloom": 336030
+     },
+     "time_s": 1440693,
+     "power": 1306557,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "144"
+    },
+    "47": {
+     "cost_to_next": {
+      "frost_core": 2770000,
+      "icebloom": 326250
+     },
+     "time_s": 1398731,
+     "power": 1225806,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "141"
+    },
+    "46": {
+     "cost_to_next": {
+      "frost_core": 2640000,
+      "icebloom": 316740
+     },
+     "time_s": 1357991,
+     "power": 1148332,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "138"
+    },
+    "45": {
+     "cost_to_next": {
+      "frost_core": 2520000,
+      "icebloom": 307520
+     },
+     "time_s": 1318438,
+     "power": 1073923,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "135"
+    },
+    "35": {
+     "cost_to_next": {
+      "frost_core": 1340000,
+      "icebloom": 228820
+     },
+     "time_s": 981042,
+     "power": 490500,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "105"
+    },
+    "34": {
+     "cost_to_next": {
+      "frost_core": 1240000,
+      "icebloom": 222160
+     },
+     "time_s": 952468,
+     "power": 447630,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "102"
+    },
+    "33": {
+     "cost_to_next": {
+      "frost_core": 1150000,
+      "icebloom": 215690
+     },
+     "time_s": 924726,
+     "power": 407019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "99"
+    },
+    "32": {
+     "cost_to_next": {
+      "frost_core": 1070000,
+      "icebloom": 209400
+     },
+     "time_s": 897792,
+     "power": 368462,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "96"
+    },
+    "31": {
+     "cost_to_next": {
+      "frost_core": 986000,
+      "icebloom": 203310
+     },
+     "time_s": 871643,
+     "power": 332019,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "93"
+    },
+    "30": {
+     "cost_to_next": {
+      "frost_core": 913000,
+      "icebloom": 197380
+     },
+     "time_s": 726369,
+     "power": 297468,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "90"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 830000,
+      "icebloom": 164490
+     },
+     "time_s": 698432,
+     "power": 267379,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "87"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 755000,
+      "icebloom": 153730
+     },
+     "time_s": 671569,
+     "power": 239255,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "84"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 686000,
+      "icebloom": 143670
+     },
+     "time_s": 645739,
+     "power": 212962,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "81"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 624000,
+      "icebloom": 134270
+     },
+     "time_s": 587036,
+     "power": 188348,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "78"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 567000,
+      "icebloom": 125490
+     },
+     "time_s": 533669,
+     "power": 165977,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "75"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 515000,
+      "icebloom": 117280
+     },
+     "time_s": 485153,
+     "power": 145648,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "72"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 469000,
+      "icebloom": 109600
+     },
+     "time_s": 441048,
+     "power": 127152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "69"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 407000,
+      "icebloom": 99640
+     },
+     "time_s": 400953,
+     "power": 110700,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "66"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 354000,
+      "icebloom": 90580
+     },
+     "time_s": 364503,
+     "power": 96044,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "63"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 308000,
+      "icebloom": 82350
+     },
+     "time_s": 303752,
+     "power": 82979,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "60"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 268000,
+      "icebloom": 63340
+     },
+     "time_s": 233655,
+     "power": 71879,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "57"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 233000,
+      "icebloom": 57590
+     },
+     "time_s": 179735,
+     "power": 62838,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "54"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 194000,
+      "icebloom": 47990
+     },
+     "time_s": 171176,
+     "power": 55606,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "51"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 176000,
+      "icebloom": 43630
+     },
+     "time_s": 163025,
+     "power": 48883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "48"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 160000,
+      "icebloom": 39660
+     },
+     "time_s": 155262,
+     "power": 42623,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "45"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 146000,
+      "icebloom": 34490
+     },
+     "time_s": 147868,
+     "power": 36781,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "42"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 133000,
+      "icebloom": 26530
+     },
+     "time_s": 140827,
+     "power": 31330,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "39"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 121000,
+      "icebloom": 23070
+     },
+     "time_s": 134121,
+     "power": 26245,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "36"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 110000,
+      "icebloom": 20060
+     },
+     "time_s": 127734,
+     "power": 21501,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "33"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 99600,
+      "icebloom": 17440
+     },
+     "time_s": 98257,
+     "power": 17079,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "30"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 90600,
+      "icebloom": 15170
+     },
+     "time_s": 75582,
+     "power": 13416,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "27"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 69700,
+      "icebloom": 11670
+     },
+     "time_s": 62985,
+     "power": 10598,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "24"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 63300,
+      "icebloom": 10610
+     },
+     "time_s": 52487,
+     "power": 8152,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "21"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 57600,
+      "icebloom": 9640
+     },
+     "time_s": 43739,
+     "power": 6023,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "18"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 52300,
+      "icebloom": 6430
+     },
+     "time_s": 36449,
+     "power": 4168,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "15"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 37400,
+      "icebloom": 3780
+     },
+     "time_s": 30374,
+     "power": 2738,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "12"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 24900,
+      "icebloom": 2220
+     },
+     "time_s": 25312,
+     "power": 1664,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "9"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 14700,
+      "icebloom": 1170
+     },
+     "time_s": 21093,
+     "power": 883,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "6"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 8620,
+      "icebloom": 490
+     },
+     "time_s": 17578,
+     "power": 300,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "3"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 4540,
+      "icebloom": 170
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    },
+    "36": {
+     "cost_to_next": {
+      "frost_core": 1450000,
+      "icebloom": 235690
+     },
+     "time_s": 1010473,
+     "power": 535834,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "108"
+    },
+    "37": {
+     "cost_to_next": {
+      "frost_core": 1560000,
+      "icebloom": 242760
+     },
+     "time_s": 1040787,
+     "power": 583837,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "111"
+    },
+    "38": {
+     "cost_to_next": {
+      "frost_core": 1690000,
+      "icebloom": 250040
+     },
+     "time_s": 1072011,
+     "power": 634527,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "114"
+    },
+    "39": {
+     "cost_to_next": {
+      "frost_core": 1830000,
+      "icebloom": 257540
+     },
+     "time_s": 1104171,
+     "power": 688297,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "117"
+    },
+    "40": {
+     "cost_to_next": {
+      "frost_core": 1970000,
+      "icebloom": 265270
+     },
+     "time_s": 1137296,
+     "power": 745355,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "120"
+    },
+    "41": {
+     "cost_to_next": {
+      "frost_core": 2070000,
+      "icebloom": 273230
+     },
+     "time_s": 1171415,
+     "power": 805720,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "123"
+    },
+    "42": {
+     "cost_to_next": {
+      "frost_core": 2170000,
+      "icebloom": 281420
+     },
+     "time_s": 1206558,
+     "power": 868663,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "126"
+    },
+    "43": {
+     "cost_to_next": {
+      "frost_core": 2280000,
+      "icebloom": 289860
+     },
+     "time_s": 1242754,
+     "power": 934205,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "129"
+    },
+    "44": {
+     "cost_to_next": {
+      "frost_core": 2400000,
+      "icebloom": 298560
+     },
+     "time_s": 1280037,
+     "power": 1002555,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "132"
+    }
+   }
+  },
+  "Command Post": {
+   "max_level": 30,
+   "levels": {
+    "0": {
+     "cost_to_next": {
+      "frost_core": 700,
+      "icebloom": 200
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 47100,
+      "icebloom": 75210
+     },
+     "time_s": 51680,
+     "power": 9064,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "13"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 39200,
+      "icebloom": 60170
+     },
+     "time_s": 46982,
+     "power": 7296,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "12"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 32700,
+      "icebloom": 48140
+     },
+     "time_s": 42711,
+     "power": 5744,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "11"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 27200,
+      "icebloom": 38510
+     },
+     "time_s": 28474,
+     "power": 4380,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "10"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 1440,
+      "icebloom": 590
+     },
+     "time_s": 4414,
+     "power": 300,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "1"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 2590,
+      "icebloom": 1470
+     },
+     "time_s": 5297,
+     "power": 432,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "2"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 4650,
+      "icebloom": 2950
+     },
+     "time_s": 6357,
+     "power": 607,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "3"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 7450,
+      "icebloom": 5310
+     },
+     "time_s": 7628,
+     "power": 846,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "4"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 11200,
+      "icebloom": 9550
+     },
+     "time_s": 9154,
+     "power": 1168,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "5"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 13400,
+      "icebloom": 15280
+     },
+     "time_s": 10985,
+     "power": 1597,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "6"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 14700,
+      "icebloom": 18340
+     },
+     "time_s": 13182,
+     "power": 2111,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "7"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 16200,
+      "icebloom": 22000
+     },
+     "time_s": 15818,
+     "power": 2702,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "8"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 22700,
+      "icebloom": 30810
+     },
+     "time_s": 18982,
+     "power": 3385,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "9"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 56500,
+      "icebloom": 105300
+     },
+     "time_s": 56848,
+     "power": 11084,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "14"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 67800,
+      "icebloom": 131620
+     },
+     "time_s": 62533,
+     "power": 13394,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "15"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 81400,
+      "icebloom": 157940
+     },
+     "time_s": 68786,
+     "power": 16040,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "16"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 97600,
+      "icebloom": 189530
+     },
+     "time_s": 75665,
+     "power": 19079,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "17"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 127000,
+      "icebloom": 246390
+     },
+     "time_s": 83232,
+     "power": 22573,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "18"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 152000,
+      "icebloom": 295670
+     },
+     "time_s": 124848,
+     "power": 27451,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "19"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 183000,
+      "icebloom": 413940
+     },
+     "time_s": 187272,
+     "power": 34046,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "20"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 219000,
+      "icebloom": 488450
+     },
+     "time_s": 262180,
+     "power": 42720,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "21"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 263000,
+      "icebloom": 576370
+     },
+     "time_s": 314617,
+     "power": 53118,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "22"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 316000,
+      "icebloom": 680120
+     },
+     "time_s": 377540,
+     "power": 65600,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "23"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 363000,
+      "icebloom": 782140
+     },
+     "time_s": 453048,
+     "power": 80585,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "24"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 418000,
+      "icebloom": 899460
+     },
+     "time_s": 543658,
+     "power": 98264,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "25"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 480000,
+      "icebloom": 1034380
+     },
+     "time_s": 652389,
+     "power": 119149,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "26"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 552000,
+      "icebloom": 1189530
+     },
+     "time_s": 782867,
+     "power": 143806,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "27"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 635000,
+      "icebloom": 1367960
+     },
+     "time_s": 861154,
+     "power": 171379,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "28"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 730000,
+      "icebloom": 1573160
+     },
+     "time_s": 947270,
+     "power": 202230,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "29"
+    },
+    "30": {
+     "cost_to_next": {
+      "frost_core": 752000,
+      "icebloom": 1620350
+     },
+     "time_s": 1041997,
+     "power": 236757,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "30"
+    },
+    "31": {
+     "cost_to_next": {
+      "frost_core": 775000,
+      "icebloom": 1668960
+     },
+     "time_s": 1073257,
+     "power": 272322,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "31"
+    },
+    "32": {
+     "cost_to_next": {
+      "frost_core": 798000,
+      "icebloom": 1719030
+     },
+     "time_s": 1105454,
+     "power": 308962,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "32"
+    },
+    "33": {
+     "cost_to_next": {
+      "frost_core": 822000,
+      "icebloom": 1770600
+     },
+     "time_s": 1138618,
+     "power": 346696,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "33"
+    },
+    "34": {
+     "cost_to_next": {
+      "frost_core": 847000,
+      "icebloom": 1823720
+     },
+     "time_s": 1172776,
+     "power": 385564,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "34"
+    },
+    "35": {
+     "cost_to_next": {
+      "frost_core": 872000,
+      "icebloom": 1878430
+     },
+     "time_s": 1207960,
+     "power": 425604,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "35"
+    },
+    "36": {
+     "cost_to_next": {
+      "frost_core": 898000,
+      "icebloom": 1934790
+     },
+     "time_s": 1244199,
+     "power": 466837,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "36"
+    },
+    "37": {
+     "cost_to_next": {
+      "frost_core": 925000,
+      "icebloom": 1992830
+     },
+     "time_s": 1281525,
+     "power": 509305,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "37"
+    },
+    "38": {
+     "cost_to_next": {
+      "frost_core": 953000,
+      "icebloom": 2052620
+     },
+     "time_s": 1319970,
+     "power": 553048,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "38"
+    },
+    "39": {
+     "cost_to_next": {
+      "frost_core": 982000,
+      "icebloom": 2114190
+     },
+     "time_s": 1359569,
+     "power": 598108,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "39"
+    },
+    "40": {
+     "cost_to_next": {
+      "frost_core": 1010000,
+      "icebloom": 2177620
+     },
+     "time_s": 1400356,
+     "power": 644527,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "40"
+    },
+    "41": {
+     "cost_to_next": {
+      "frost_core": 1040000,
+      "icebloom": 2242950
+     },
+     "time_s": 1442367,
+     "power": 692311,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "41"
+    },
+    "42": {
+     "cost_to_next": {
+      "frost_core": 1070000,
+      "icebloom": 2310240
+     },
+     "time_s": 1485638,
+     "power": 741523,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "42"
+    },
+    "43": {
+     "cost_to_next": {
+      "frost_core": 1100000,
+      "icebloom": 2379540
+     },
+     "time_s": 1530207,
+     "power": 792189,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "43"
+    },
+    "44": {
+     "cost_to_next": {
+      "frost_core": 1140000,
+      "icebloom": 2450930
+     },
+     "time_s": 1576114,
+     "power": 844336,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "44"
+    },
+    "45": {
+     "cost_to_next": {
+      "frost_core": 1170000,
+      "icebloom": 2524460
+     },
+     "time_s": 1623397,
+     "power": 898178,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "45"
+    },
+    "46": {
+     "cost_to_next": {
+      "frost_core": 1210000,
+      "icebloom": 2600190
+     },
+     "time_s": 1672099,
+     "power": 953557,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "46"
+    },
+    "47": {
+     "cost_to_next": {
+      "frost_core": 1240000,
+      "icebloom": 2678200
+     },
+     "time_s": 1722262,
+     "power": 1010689,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "47"
+    },
+    "48": {
+     "cost_to_next": {
+      "frost_core": 1280000,
+      "icebloom": 2758540
+     },
+     "time_s": 1773930,
+     "power": 1069417,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "48"
+    },
+    "49": {
+     "cost_to_next": {
+      "frost_core": 1320000,
+      "icebloom": 2841300
+     },
+     "time_s": 1827148,
+     "power": 1129959,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "49"
+    },
+    "50": {
+     "cost_to_next": {},
+     "time_s": 1881962,
+     "power": 1192348,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": "50"
+    }
+   }
+  },
+  "Smart Greenhouse Ⅴ": {
+   "max_level": 30,
+   "levels": {
+    "25": {
+     "cost_to_next": {
+      "frost_core": 1550000,
+      "icebloom": 0
+     },
+     "time_s": 364550,
+     "power": 180545,
+     "icebloom_per_h": 9720,
+     "resistance": 0,
+     "local_num": "9720"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 1350000,
+      "icebloom": 0
+     },
+     "time_s": 303791,
+     "power": 147942,
+     "icebloom_per_h": 9330,
+     "resistance": 0,
+     "local_num": "9330"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 1170000,
+      "icebloom": 0
+     },
+     "time_s": 253159,
+     "power": 119929,
+     "icebloom_per_h": 8950,
+     "resistance": 0,
+     "local_num": "8950"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 992000,
+      "icebloom": 0
+     },
+     "time_s": 210966,
+     "power": 96266,
+     "icebloom_per_h": 8550,
+     "resistance": 0,
+     "local_num": "8550"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 841000,
+      "icebloom": 0
+     },
+     "time_s": 175805,
+     "power": 76278,
+     "icebloom_per_h": 8160,
+     "resistance": 0,
+     "local_num": "8160"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 712000,
+      "icebloom": 0
+     },
+     "time_s": 125575,
+     "power": 59412,
+     "icebloom_per_h": 7780,
+     "resistance": 0,
+     "local_num": "7780"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 509000,
+      "icebloom": 0
+     },
+     "time_s": 83716,
+     "power": 47357,
+     "icebloom_per_h": 7390,
+     "resistance": 0,
+     "local_num": "7390"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 424000,
+      "icebloom": 0
+     },
+     "time_s": 55811,
+     "power": 37733,
+     "icebloom_per_h": 7000,
+     "resistance": 0,
+     "local_num": "7000"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 326000,
+      "icebloom": 0
+     },
+     "time_s": 50737,
+     "power": 30505,
+     "icebloom_per_h": 6610,
+     "resistance": 0,
+     "local_num": "6610"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 272000,
+      "icebloom": 0
+     },
+     "time_s": 46125,
+     "power": 24391,
+     "icebloom_per_h": 6220,
+     "resistance": 0,
+     "local_num": "6220"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 226000,
+      "icebloom": 0
+     },
+     "time_s": 41931,
+     "power": 19231,
+     "icebloom_per_h": 5830,
+     "resistance": 0,
+     "local_num": "5830"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 181000,
+      "icebloom": 0
+     },
+     "time_s": 38119,
+     "power": 14999,
+     "icebloom_per_h": 5450,
+     "resistance": 0,
+     "local_num": "5450"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 129000,
+      "icebloom": 0
+     },
+     "time_s": 34654,
+     "power": 11818,
+     "icebloom_per_h": 5060,
+     "resistance": 0,
+     "local_num": "5060"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 104000,
+      "icebloom": 0
+     },
+     "time_s": 31504,
+     "power": 9175,
+     "icebloom_per_h": 4660,
+     "resistance": 0,
+     "local_num": "4660"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 82800,
+      "icebloom": 0
+     },
+     "time_s": 28640,
+     "power": 6993,
+     "icebloom_per_h": 4280,
+     "resistance": 0,
+     "local_num": "4280"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 66300,
+      "icebloom": 0
+     },
+     "time_s": 19093,
+     "power": 5178,
+     "icebloom_per_h": 3890,
+     "resistance": 0,
+     "local_num": "3890"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 53000,
+      "icebloom": 0
+     },
+     "time_s": 12728,
+     "power": 3803,
+     "icebloom_per_h": 3500,
+     "resistance": 0,
+     "local_num": "3500"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 37900,
+      "icebloom": 0
+     },
+     "time_s": 10607,
+     "power": 2838,
+     "icebloom_per_h": 3110,
+     "resistance": 0,
+     "local_num": "3110"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 31600,
+      "icebloom": 0
+     },
+     "time_s": 8839,
+     "power": 2034,
+     "icebloom_per_h": 2720,
+     "resistance": 0,
+     "local_num": "2720"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 26300,
+      "icebloom": 0
+     },
+     "time_s": 7366,
+     "power": 1365,
+     "icebloom_per_h": 2330,
+     "resistance": 0,
+     "local_num": "2330"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 16400,
+      "icebloom": 0
+     },
+     "time_s": 6138,
+     "power": 911,
+     "icebloom_per_h": 1940,
+     "resistance": 0,
+     "local_num": "1940"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 9130,
+      "icebloom": 0
+     },
+     "time_s": 5115,
+     "power": 618,
+     "icebloom_per_h": 1560,
+     "resistance": 0,
+     "local_num": "1560"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 5070,
+      "icebloom": 0
+     },
+     "time_s": 4262,
+     "power": 421,
+     "icebloom_per_h": 1170,
+     "resistance": 0,
+     "local_num": "1170"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 2540,
+      "icebloom": 0
+     },
+     "time_s": 3552,
+     "power": 289,
+     "icebloom_per_h": 760,
+     "resistance": 0,
+     "local_num": "760"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 1010,
+      "icebloom": 0
+     },
+     "time_s": 2960,
+     "power": 200,
+     "icebloom_per_h": 410,
+     "resistance": 0,
+     "local_num": "410"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 300,
+      "icebloom": 0
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 1780000,
+      "icebloom": 0
+     },
+     "time_s": 437460,
+     "power": 218356,
+     "icebloom_per_h": 10110,
+     "resistance": 0,
+     "local_num": "10110"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 2050000,
+      "icebloom": 0
+     },
+     "time_s": 524952,
+     "power": 262230,
+     "icebloom_per_h": 10490,
+     "resistance": 0,
+     "local_num": "10490"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 2350000,
+      "icebloom": 0
+     },
+     "time_s": 577447,
+     "power": 312216,
+     "icebloom_per_h": 10890,
+     "resistance": 0,
+     "local_num": "10890"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 2710000,
+      "icebloom": 0
+     },
+     "time_s": 635192,
+     "power": 368982,
+     "icebloom_per_h": 11280,
+     "resistance": 0,
+     "local_num": "11280"
+    },
+    "30": {
+     "cost_to_next": {},
+     "time_s": 698711,
+     "power": 433768,
+     "icebloom_per_h": 11660,
+     "resistance": 0,
+     "local_num": "11660"
+    }
+   }
+  },
+  "Smart Greenhouse Ⅲ": {
+   "max_level": 30,
+   "levels": {
+    "30": {
+     "cost_to_next": {},
+     "time_s": 698711,
+     "power": 433768,
+     "icebloom_per_h": 11660,
+     "resistance": 0,
+     "local_num": "11660"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 2710000,
+      "icebloom": 0
+     },
+     "time_s": 635192,
+     "power": 368982,
+     "icebloom_per_h": 11280,
+     "resistance": 0,
+     "local_num": "11280"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 2350000,
+      "icebloom": 0
+     },
+     "time_s": 577447,
+     "power": 312216,
+     "icebloom_per_h": 10890,
+     "resistance": 0,
+     "local_num": "10890"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 2050000,
+      "icebloom": 0
+     },
+     "time_s": 524952,
+     "power": 262230,
+     "icebloom_per_h": 10490,
+     "resistance": 0,
+     "local_num": "10490"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 1780000,
+      "icebloom": 0
+     },
+     "time_s": 437460,
+     "power": 218356,
+     "icebloom_per_h": 10110,
+     "resistance": 0,
+     "local_num": "10110"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 1550000,
+      "icebloom": 0
+     },
+     "time_s": 364550,
+     "power": 180545,
+     "icebloom_per_h": 9720,
+     "resistance": 0,
+     "local_num": "9720"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 1350000,
+      "icebloom": 0
+     },
+     "time_s": 303791,
+     "power": 147942,
+     "icebloom_per_h": 9330,
+     "resistance": 0,
+     "local_num": "9330"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 1170000,
+      "icebloom": 0
+     },
+     "time_s": 253159,
+     "power": 119929,
+     "icebloom_per_h": 8950,
+     "resistance": 0,
+     "local_num": "8950"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 992000,
+      "icebloom": 0
+     },
+     "time_s": 210966,
+     "power": 96266,
+     "icebloom_per_h": 8550,
+     "resistance": 0,
+     "local_num": "8550"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 841000,
+      "icebloom": 0
+     },
+     "time_s": 175805,
+     "power": 76278,
+     "icebloom_per_h": 8160,
+     "resistance": 0,
+     "local_num": "8160"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 712000,
+      "icebloom": 0
+     },
+     "time_s": 125575,
+     "power": 59412,
+     "icebloom_per_h": 7780,
+     "resistance": 0,
+     "local_num": "7780"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 509000,
+      "icebloom": 0
+     },
+     "time_s": 83716,
+     "power": 47357,
+     "icebloom_per_h": 7390,
+     "resistance": 0,
+     "local_num": "7390"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 424000,
+      "icebloom": 0
+     },
+     "time_s": 55811,
+     "power": 37733,
+     "icebloom_per_h": 7000,
+     "resistance": 0,
+     "local_num": "7000"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 326000,
+      "icebloom": 0
+     },
+     "time_s": 50737,
+     "power": 30505,
+     "icebloom_per_h": 6610,
+     "resistance": 0,
+     "local_num": "6610"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 272000,
+      "icebloom": 0
+     },
+     "time_s": 46125,
+     "power": 24391,
+     "icebloom_per_h": 6220,
+     "resistance": 0,
+     "local_num": "6220"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 226000,
+      "icebloom": 0
+     },
+     "time_s": 41931,
+     "power": 19231,
+     "icebloom_per_h": 5830,
+     "resistance": 0,
+     "local_num": "5830"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 181000,
+      "icebloom": 0
+     },
+     "time_s": 38119,
+     "power": 14999,
+     "icebloom_per_h": 5450,
+     "resistance": 0,
+     "local_num": "5450"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 129000,
+      "icebloom": 0
+     },
+     "time_s": 34654,
+     "power": 11818,
+     "icebloom_per_h": 5060,
+     "resistance": 0,
+     "local_num": "5060"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 104000,
+      "icebloom": 0
+     },
+     "time_s": 31504,
+     "power": 9175,
+     "icebloom_per_h": 4660,
+     "resistance": 0,
+     "local_num": "4660"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 82800,
+      "icebloom": 0
+     },
+     "time_s": 28640,
+     "power": 6993,
+     "icebloom_per_h": 4280,
+     "resistance": 0,
+     "local_num": "4280"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 66300,
+      "icebloom": 0
+     },
+     "time_s": 19093,
+     "power": 5178,
+     "icebloom_per_h": 3890,
+     "resistance": 0,
+     "local_num": "3890"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 53000,
+      "icebloom": 0
+     },
+     "time_s": 12728,
+     "power": 3803,
+     "icebloom_per_h": 3500,
+     "resistance": 0,
+     "local_num": "3500"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 37900,
+      "icebloom": 0
+     },
+     "time_s": 10607,
+     "power": 2838,
+     "icebloom_per_h": 3110,
+     "resistance": 0,
+     "local_num": "3110"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 31600,
+      "icebloom": 0
+     },
+     "time_s": 8839,
+     "power": 2034,
+     "icebloom_per_h": 2720,
+     "resistance": 0,
+     "local_num": "2720"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 26300,
+      "icebloom": 0
+     },
+     "time_s": 7366,
+     "power": 1365,
+     "icebloom_per_h": 2330,
+     "resistance": 0,
+     "local_num": "2330"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 16400,
+      "icebloom": 0
+     },
+     "time_s": 6138,
+     "power": 911,
+     "icebloom_per_h": 1940,
+     "resistance": 0,
+     "local_num": "1940"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 9130,
+      "icebloom": 0
+     },
+     "time_s": 5115,
+     "power": 618,
+     "icebloom_per_h": 1560,
+     "resistance": 0,
+     "local_num": "1560"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 5070,
+      "icebloom": 0
+     },
+     "time_s": 4262,
+     "power": 421,
+     "icebloom_per_h": 1170,
+     "resistance": 0,
+     "local_num": "1170"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 2540,
+      "icebloom": 0
+     },
+     "time_s": 3552,
+     "power": 289,
+     "icebloom_per_h": 760,
+     "resistance": 0,
+     "local_num": "760"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 1010,
+      "icebloom": 0
+     },
+     "time_s": 2960,
+     "power": 200,
+     "icebloom_per_h": 410,
+     "resistance": 0,
+     "local_num": "410"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 300,
+      "icebloom": 0
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    }
+   }
+  },
+  "Smart Greenhouse Ⅱ": {
+   "max_level": 30,
+   "levels": {
+    "30": {
+     "cost_to_next": {},
+     "time_s": 698711,
+     "power": 433768,
+     "icebloom_per_h": 11660,
+     "resistance": 0,
+     "local_num": "11660"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 2710000,
+      "icebloom": 0
+     },
+     "time_s": 635192,
+     "power": 368982,
+     "icebloom_per_h": 11280,
+     "resistance": 0,
+     "local_num": "11280"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 2350000,
+      "icebloom": 0
+     },
+     "time_s": 577447,
+     "power": 312216,
+     "icebloom_per_h": 10890,
+     "resistance": 0,
+     "local_num": "10890"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 2050000,
+      "icebloom": 0
+     },
+     "time_s": 524952,
+     "power": 262230,
+     "icebloom_per_h": 10490,
+     "resistance": 0,
+     "local_num": "10490"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 1780000,
+      "icebloom": 0
+     },
+     "time_s": 437460,
+     "power": 218356,
+     "icebloom_per_h": 10110,
+     "resistance": 0,
+     "local_num": "10110"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 1550000,
+      "icebloom": 0
+     },
+     "time_s": 364550,
+     "power": 180545,
+     "icebloom_per_h": 9720,
+     "resistance": 0,
+     "local_num": "9720"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 1350000,
+      "icebloom": 0
+     },
+     "time_s": 303791,
+     "power": 147942,
+     "icebloom_per_h": 9330,
+     "resistance": 0,
+     "local_num": "9330"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 1170000,
+      "icebloom": 0
+     },
+     "time_s": 253159,
+     "power": 119929,
+     "icebloom_per_h": 8950,
+     "resistance": 0,
+     "local_num": "8950"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 992000,
+      "icebloom": 0
+     },
+     "time_s": 210966,
+     "power": 96266,
+     "icebloom_per_h": 8550,
+     "resistance": 0,
+     "local_num": "8550"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 841000,
+      "icebloom": 0
+     },
+     "time_s": 175805,
+     "power": 76278,
+     "icebloom_per_h": 8160,
+     "resistance": 0,
+     "local_num": "8160"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 712000,
+      "icebloom": 0
+     },
+     "time_s": 125575,
+     "power": 59412,
+     "icebloom_per_h": 7780,
+     "resistance": 0,
+     "local_num": "7780"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 509000,
+      "icebloom": 0
+     },
+     "time_s": 83716,
+     "power": 47357,
+     "icebloom_per_h": 7390,
+     "resistance": 0,
+     "local_num": "7390"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 424000,
+      "icebloom": 0
+     },
+     "time_s": 55811,
+     "power": 37733,
+     "icebloom_per_h": 7000,
+     "resistance": 0,
+     "local_num": "7000"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 326000,
+      "icebloom": 0
+     },
+     "time_s": 50737,
+     "power": 30505,
+     "icebloom_per_h": 6610,
+     "resistance": 0,
+     "local_num": "6610"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 272000,
+      "icebloom": 0
+     },
+     "time_s": 46125,
+     "power": 24391,
+     "icebloom_per_h": 6220,
+     "resistance": 0,
+     "local_num": "6220"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 226000,
+      "icebloom": 0
+     },
+     "time_s": 41931,
+     "power": 19231,
+     "icebloom_per_h": 5830,
+     "resistance": 0,
+     "local_num": "5830"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 181000,
+      "icebloom": 0
+     },
+     "time_s": 38119,
+     "power": 14999,
+     "icebloom_per_h": 5450,
+     "resistance": 0,
+     "local_num": "5450"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 129000,
+      "icebloom": 0
+     },
+     "time_s": 34654,
+     "power": 11818,
+     "icebloom_per_h": 5060,
+     "resistance": 0,
+     "local_num": "5060"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 104000,
+      "icebloom": 0
+     },
+     "time_s": 31504,
+     "power": 9175,
+     "icebloom_per_h": 4660,
+     "resistance": 0,
+     "local_num": "4660"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 82800,
+      "icebloom": 0
+     },
+     "time_s": 28640,
+     "power": 6993,
+     "icebloom_per_h": 4280,
+     "resistance": 0,
+     "local_num": "4280"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 66300,
+      "icebloom": 0
+     },
+     "time_s": 19093,
+     "power": 5178,
+     "icebloom_per_h": 3890,
+     "resistance": 0,
+     "local_num": "3890"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 53000,
+      "icebloom": 0
+     },
+     "time_s": 12728,
+     "power": 3803,
+     "icebloom_per_h": 3500,
+     "resistance": 0,
+     "local_num": "3500"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 37900,
+      "icebloom": 0
+     },
+     "time_s": 10607,
+     "power": 2838,
+     "icebloom_per_h": 3110,
+     "resistance": 0,
+     "local_num": "3110"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 31600,
+      "icebloom": 0
+     },
+     "time_s": 8839,
+     "power": 2034,
+     "icebloom_per_h": 2720,
+     "resistance": 0,
+     "local_num": "2720"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 26300,
+      "icebloom": 0
+     },
+     "time_s": 7366,
+     "power": 1365,
+     "icebloom_per_h": 2330,
+     "resistance": 0,
+     "local_num": "2330"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 16400,
+      "icebloom": 0
+     },
+     "time_s": 6138,
+     "power": 911,
+     "icebloom_per_h": 1940,
+     "resistance": 0,
+     "local_num": "1940"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 9130,
+      "icebloom": 0
+     },
+     "time_s": 5115,
+     "power": 618,
+     "icebloom_per_h": 1560,
+     "resistance": 0,
+     "local_num": "1560"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 5070,
+      "icebloom": 0
+     },
+     "time_s": 4262,
+     "power": 421,
+     "icebloom_per_h": 1170,
+     "resistance": 0,
+     "local_num": "1170"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 2540,
+      "icebloom": 0
+     },
+     "time_s": 3552,
+     "power": 289,
+     "icebloom_per_h": 760,
+     "resistance": 0,
+     "local_num": "760"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 1010,
+      "icebloom": 0
+     },
+     "time_s": 2960,
+     "power": 200,
+     "icebloom_per_h": 410,
+     "resistance": 0,
+     "local_num": "410"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 300,
+      "icebloom": 0
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    }
+   }
+  },
+  "Smart Greenhouse Ⅰ": {
+   "max_level": 30,
+   "levels": {
+    "30": {
+     "cost_to_next": {},
+     "time_s": 698711,
+     "power": 433768,
+     "icebloom_per_h": 11660,
+     "resistance": 0,
+     "local_num": "11660"
+    },
+    "29": {
+     "cost_to_next": {
+      "frost_core": 2710000,
+      "icebloom": 0
+     },
+     "time_s": 635192,
+     "power": 368982,
+     "icebloom_per_h": 11280,
+     "resistance": 0,
+     "local_num": "11280"
+    },
+    "28": {
+     "cost_to_next": {
+      "frost_core": 2350000,
+      "icebloom": 0
+     },
+     "time_s": 577447,
+     "power": 312216,
+     "icebloom_per_h": 10890,
+     "resistance": 0,
+     "local_num": "10890"
+    },
+    "27": {
+     "cost_to_next": {
+      "frost_core": 2050000,
+      "icebloom": 0
+     },
+     "time_s": 524952,
+     "power": 262230,
+     "icebloom_per_h": 10490,
+     "resistance": 0,
+     "local_num": "10490"
+    },
+    "26": {
+     "cost_to_next": {
+      "frost_core": 1780000,
+      "icebloom": 0
+     },
+     "time_s": 437460,
+     "power": 218356,
+     "icebloom_per_h": 10110,
+     "resistance": 0,
+     "local_num": "10110"
+    },
+    "25": {
+     "cost_to_next": {
+      "frost_core": 1550000,
+      "icebloom": 0
+     },
+     "time_s": 364550,
+     "power": 180545,
+     "icebloom_per_h": 9720,
+     "resistance": 0,
+     "local_num": "9720"
+    },
+    "24": {
+     "cost_to_next": {
+      "frost_core": 1350000,
+      "icebloom": 0
+     },
+     "time_s": 303791,
+     "power": 147942,
+     "icebloom_per_h": 9330,
+     "resistance": 0,
+     "local_num": "9330"
+    },
+    "23": {
+     "cost_to_next": {
+      "frost_core": 1170000,
+      "icebloom": 0
+     },
+     "time_s": 253159,
+     "power": 119929,
+     "icebloom_per_h": 8950,
+     "resistance": 0,
+     "local_num": "8950"
+    },
+    "22": {
+     "cost_to_next": {
+      "frost_core": 992000,
+      "icebloom": 0
+     },
+     "time_s": 210966,
+     "power": 96266,
+     "icebloom_per_h": 8550,
+     "resistance": 0,
+     "local_num": "8550"
+    },
+    "21": {
+     "cost_to_next": {
+      "frost_core": 841000,
+      "icebloom": 0
+     },
+     "time_s": 175805,
+     "power": 76278,
+     "icebloom_per_h": 8160,
+     "resistance": 0,
+     "local_num": "8160"
+    },
+    "20": {
+     "cost_to_next": {
+      "frost_core": 712000,
+      "icebloom": 0
+     },
+     "time_s": 125575,
+     "power": 59412,
+     "icebloom_per_h": 7780,
+     "resistance": 0,
+     "local_num": "7780"
+    },
+    "19": {
+     "cost_to_next": {
+      "frost_core": 509000,
+      "icebloom": 0
+     },
+     "time_s": 83716,
+     "power": 47357,
+     "icebloom_per_h": 7390,
+     "resistance": 0,
+     "local_num": "7390"
+    },
+    "18": {
+     "cost_to_next": {
+      "frost_core": 424000,
+      "icebloom": 0
+     },
+     "time_s": 55811,
+     "power": 37733,
+     "icebloom_per_h": 7000,
+     "resistance": 0,
+     "local_num": "7000"
+    },
+    "17": {
+     "cost_to_next": {
+      "frost_core": 326000,
+      "icebloom": 0
+     },
+     "time_s": 50737,
+     "power": 30505,
+     "icebloom_per_h": 6610,
+     "resistance": 0,
+     "local_num": "6610"
+    },
+    "16": {
+     "cost_to_next": {
+      "frost_core": 272000,
+      "icebloom": 0
+     },
+     "time_s": 46125,
+     "power": 24391,
+     "icebloom_per_h": 6220,
+     "resistance": 0,
+     "local_num": "6220"
+    },
+    "15": {
+     "cost_to_next": {
+      "frost_core": 226000,
+      "icebloom": 0
+     },
+     "time_s": 41931,
+     "power": 19231,
+     "icebloom_per_h": 5830,
+     "resistance": 0,
+     "local_num": "5830"
+    },
+    "14": {
+     "cost_to_next": {
+      "frost_core": 181000,
+      "icebloom": 0
+     },
+     "time_s": 38119,
+     "power": 14999,
+     "icebloom_per_h": 5450,
+     "resistance": 0,
+     "local_num": "5450"
+    },
+    "13": {
+     "cost_to_next": {
+      "frost_core": 129000,
+      "icebloom": 0
+     },
+     "time_s": 34654,
+     "power": 11818,
+     "icebloom_per_h": 5060,
+     "resistance": 0,
+     "local_num": "5060"
+    },
+    "12": {
+     "cost_to_next": {
+      "frost_core": 104000,
+      "icebloom": 0
+     },
+     "time_s": 31504,
+     "power": 9175,
+     "icebloom_per_h": 4660,
+     "resistance": 0,
+     "local_num": "4660"
+    },
+    "11": {
+     "cost_to_next": {
+      "frost_core": 82800,
+      "icebloom": 0
+     },
+     "time_s": 28640,
+     "power": 6993,
+     "icebloom_per_h": 4280,
+     "resistance": 0,
+     "local_num": "4280"
+    },
+    "10": {
+     "cost_to_next": {
+      "frost_core": 66300,
+      "icebloom": 0
+     },
+     "time_s": 19093,
+     "power": 5178,
+     "icebloom_per_h": 3890,
+     "resistance": 0,
+     "local_num": "3890"
+    },
+    "9": {
+     "cost_to_next": {
+      "frost_core": 53000,
+      "icebloom": 0
+     },
+     "time_s": 12728,
+     "power": 3803,
+     "icebloom_per_h": 3500,
+     "resistance": 0,
+     "local_num": "3500"
+    },
+    "8": {
+     "cost_to_next": {
+      "frost_core": 37900,
+      "icebloom": 0
+     },
+     "time_s": 10607,
+     "power": 2838,
+     "icebloom_per_h": 3110,
+     "resistance": 0,
+     "local_num": "3110"
+    },
+    "7": {
+     "cost_to_next": {
+      "frost_core": 31600,
+      "icebloom": 0
+     },
+     "time_s": 8839,
+     "power": 2034,
+     "icebloom_per_h": 2720,
+     "resistance": 0,
+     "local_num": "2720"
+    },
+    "6": {
+     "cost_to_next": {
+      "frost_core": 26300,
+      "icebloom": 0
+     },
+     "time_s": 7366,
+     "power": 1365,
+     "icebloom_per_h": 2330,
+     "resistance": 0,
+     "local_num": "2330"
+    },
+    "5": {
+     "cost_to_next": {
+      "frost_core": 16400,
+      "icebloom": 0
+     },
+     "time_s": 6138,
+     "power": 911,
+     "icebloom_per_h": 1940,
+     "resistance": 0,
+     "local_num": "1940"
+    },
+    "4": {
+     "cost_to_next": {
+      "frost_core": 9130,
+      "icebloom": 0
+     },
+     "time_s": 5115,
+     "power": 618,
+     "icebloom_per_h": 1560,
+     "resistance": 0,
+     "local_num": "1560"
+    },
+    "3": {
+     "cost_to_next": {
+      "frost_core": 5070,
+      "icebloom": 0
+     },
+     "time_s": 4262,
+     "power": 421,
+     "icebloom_per_h": 1170,
+     "resistance": 0,
+     "local_num": "1170"
+    },
+    "2": {
+     "cost_to_next": {
+      "frost_core": 2540,
+      "icebloom": 0
+     },
+     "time_s": 3552,
+     "power": 289,
+     "icebloom_per_h": 760,
+     "resistance": 0,
+     "local_num": "760"
+    },
+    "1": {
+     "cost_to_next": {
+      "frost_core": 1010,
+      "icebloom": 0
+     },
+     "time_s": 2960,
+     "power": 200,
+     "icebloom_per_h": 410,
+     "resistance": 0,
+     "local_num": "410"
+    },
+    "0": {
+     "cost_to_next": {
+      "frost_core": 300,
+      "icebloom": 0
+     },
+     "time_s": 0,
+     "power": 0,
+     "icebloom_per_h": 0,
+     "resistance": 0,
+     "local_num": ""
+    }
+   }
+  }
+ }
+}
