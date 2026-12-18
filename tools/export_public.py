@@ -38,6 +38,24 @@ BLOCK = [
     "eye_calibration.json", "yolo/dataset_*", "yolo/assets/*", "yolo/backgrounds/*",
 ]
 
+# the eyes' calibration is shared as a default: only these fields (icon pictures of the
+# base/map/chat buttons and screen-area fractions), nothing about the account
+CALIBRATION_FIELDS = ("version", "work_height", "landmarks", "badge", "chat_text",
+                      "content_size", "client_size", "chat_tabs", "chat_subtabs")
+
+
+def write_default_calibration(target: Path) -> bool:
+    import json
+    src = ROOT / "eye_calibration.json"
+    if not src.exists():
+        return False
+    data = json.loads(src.read_text(encoding="utf-8"))
+    keep = {k: data[k] for k in CALIBRATION_FIELDS if k in data}
+    (target / "eye_calibration.default.json").write_text(
+        json.dumps(keep, ensure_ascii=False, indent=2), encoding="utf-8")
+    return True
+
+
 # words that must never leave the machine (tokens, account ids)
 SECRETS = ("SeToken", "GAME_ACCOUNT", "eyJhbGci", "Bearer ")
 
@@ -87,6 +105,9 @@ def main(argv: list[str]) -> int:
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(p, dst)
         copied += 1
+    if write_default_calibration(out):
+        copied += 1
+        print("eye_calibration.default.json written (the eyes' icons and screen areas)")
     print(f"copied {copied} files to {out} (left out {skipped})")
     for f in flagged:
         print("NOT copied (looks like a secret):", f)

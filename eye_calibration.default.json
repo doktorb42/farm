@@ -1,0 +1,120 @@
+{
+  "version": 2,
+  "work_height": 540,
+  "landmarks": {
+    "BAZA": {
+      "rect": [
+        0.945433,
+        0.921941,
+        0.054567,
+        0.075949
+      ],
+      "ref_size": [
+        960,
+        540
+      ],
+      "template": {
+        "w": 52,
+        "h": 41,
+        "data": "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"
+      }
+    },
+    "MAPA": {
+      "rect": [
+        0.944247,
+        0.92616,
+        0.055753,
+        0.07173
+      ],
+      "ref_size": [
+        960,
+        540
+      ],
+      "template": {
+        "w": 54,
+        "h": 39,
+        "data": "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"
+      }
+    },
+    "CZAT": {
+      "rect": [
+        0.373437,
+        0.0125,
+        0.03125,
+        0.030556
+      ],
+      "ref_size": [
+        960,
+        540
+      ],
+      "template": {
+        "w": 30,
+        "h": 16,
+        "data": "eNotUUsvA1EU/kc6932nxiMV2iaSVqYeTVQ96rEgdlYWQkJ3jS4sKogFKqURMUSUMh1tTKh41Pg5zp36Njf5vnPuOef7pBSMc0op44LRfxAMIAQjXZeKhQoOOpQh1JYIhUcIwdn04dluRh6cxhCwqpHEYjpGWONcCLPWrHxcDlruGPRRX7+yYhi6peBi1btMPb2kLTfdGwQOELKdeRhPJKds0yuGS3cZq3leP45OXz/fLGy3Ph9GOjCWkvOsV4wmU93Wx77rmKXm6ff+YsNdDwUQUrtuecUIY9RyVyr14fzOZqsctp0hKTBWV8DPfXsno76aSJcsrxyxHVPdDQfxjd9Sf+U101YvHrNfqtdESNPgXrb0beffaqavJmtPhZ9yuPpeSIAKW1GeqzYqa8bZ/fLFbXzbKd4eDeRq9qSGkKEzxrrGM2MGnZsdSM90GxPxyaTemZrq0QKoUyo/hB8ErMEYRgRpymuYy4ygEVRec65MIoSB/e0kECAUAlX6CamoKPVZBCHBWPIH0RqwkQ=="
+      }
+    }
+  },
+  "badge": {
+    "rect": [
+      0.459075,
+      0.048523,
+      0.020166,
+      0.027426
+    ],
+    "ref_aspect": 1.777778,
+    "scene": "CZAT"
+  },
+  "chat_text": {
+    "rect": [
+      0.413998,
+      0.172996,
+      0.179122,
+      0.740506
+    ],
+    "ref_aspect": 1.777778,
+    "scene": "CZAT"
+  },
+  "content_size": [
+    1280,
+    720
+  ],
+  "client_size": [
+    1280,
+    720
+  ],
+  "chat_tabs": {
+    "region": {
+      "rect": [
+        0.368921,
+        0.052743,
+        0.259786,
+        0.056962
+      ],
+      "ref_aspect": 1.777778,
+      "scene": "CZAT"
+    },
+    "labels": [
+      "Duel",
+      "World",
+      "Alliance",
+      "Friend Post",
+      "Private Chat"
+    ]
+  },
+  "chat_subtabs": {
+    "region": {
+      "rect": [
+        0.376038,
+        0.166667,
+        0.246738,
+        0.052743
+      ],
+      "ref_aspect": 1.777778,
+      "scene": "CZAT"
+    },
+    "labels": [
+      "Private Chat",
+      "Group Chat"
+    ]
+  }
+}

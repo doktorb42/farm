@@ -6,6 +6,7 @@ pixels may be trusted live in peva.eyes.pipeline / peva.eyes.state.
 """
 from __future__ import annotations
 
+import shutil
 import queue
 import threading
 import time
@@ -29,6 +30,19 @@ from peva.windows.capture_health import describe_capture
 from peva.windows.discovery import (WindowActivity, WindowAmbiguous, WindowNotFound,
                                     WindowNotVerified, WindowsWindowReader, choose_target)
 from peva.windows.sandboxie import SandboxieReader, SandboxieUnavailable
+
+def seed_calibration(path: Path) -> bool:
+    """A fresh copy of the project has no eye_calibration.json: start from the shared
+    eye_calibration.default.json (made for the 1280x720 game window). Never overwrites."""
+    default = path.with_name("eye_calibration.default.json")
+    if path.exists() or not default.exists():
+        return False
+    try:
+        shutil.copyfile(default, path)
+    except OSError:
+        return False
+    return True
+
 
 SELECT_OPTIONS = {
     "Baza — statyczna ikona": "BAZA",
@@ -110,6 +124,7 @@ class PlayerWindow:
         self.process = ProcessMonitor()
         self.calibration_path = Path(__file__).resolve().parent.parent / "eye_calibration.json"
         self.calibration_error = ""
+        seed_calibration(self.calibration_path)
         try:
             calibration = load_calibration(self.calibration_path)
         except (ValueError, OSError, KeyError, TypeError) as exc:
